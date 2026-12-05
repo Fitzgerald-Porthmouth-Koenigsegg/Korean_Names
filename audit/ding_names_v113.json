@@ -1,0 +1,1143 @@
+{
+  "version": "v113",
+  "date": "2026-12-05",
+  "scope": "丁字开头的二字姓名137条",
+  "counts": {
+    "retained": 95,
+    "confirmed_misentries_removed": 22,
+    "insufficient_full_name_evidence_removed": 20
+  },
+  "sources": {
+    "original_XML_members": 297,
+    "original_XML_articles": 1896507,
+    "original_XML_witness_paragraphs": 6145
+  },
+  "outcomes": {
+    "丁㙾": {
+      "decision": "keep",
+      "reason": "联名中韓在龜、丁㙾、許樸各自分隔，独立完整姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F20100230-01300"
+      ]
+    },
+    "丁一": {
+      "decision": "keep",
+      "reason": "疏决时正式奏「丁一推案」，与其后南義先推案格式一致，独立于其余「軍丁／一人」及丁一甫前缀。无案内省姓证据。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A05100240-01600",
+        "https://sjw.history.go.kr/id/SJW-A07030230-00800",
+        "https://sjw.history.go.kr/id/SJW-C11100280-00900"
+      ]
+    },
+    "丁万": {
+      "decision": "keep",
+      "reason": "刑曹案牍和通津下吏林盛發等分项，丁萬案称其父，语法边界完整；另有丁萬興等南朝鲜同首全名，不能推翻这条独立原例。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D27080280-00200",
+        "https://sjw.history.go.kr/id/SJW-E04060100-01700"
+      ]
+    },
+    "丁三": {
+      "decision": "hold",
+      "reason": "高丁三同段后称丁三；庆州柳/權相萬杀狱案独立受害者只记丁三，未见可断为丁姓。其余多为兵丁／三，未得完整姓名正例。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A06030020-00500",
+        "https://sjw.history.go.kr/id/SJW-F32080190-02500",
+        "https://sjw.history.go.kr/id/SJW-G12100110-01700"
+      ]
+    },
+    "丁世": {
+      "decision": "keep",
+      "reason": "AKS文科亲属表第29072行明记full_name=丁世，姓丁、本贯羅州。沃川另条仅记称名的局限不影响独立完整姓名证据。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A19010030-00300",
+        "https://sjw.history.go.kr/id/SJW-D31120050-00200",
+        "https://sjw.history.go.kr/id/SJW-L01110280-00200"
+      ]
+    },
+    "丁业": {
+      "decision": "hold",
+      "reason": "私婢称名、投路幼童名和犯釀原州人物等多例索引均미결。另有明确金丁業，未获丁姓单名業的正证。跨篇核对F39七月私婢案的拘押、勘处、释放三期，丁業始终与貴禮、世月等列名；F38明禮洞犯釀与F39龍山坊私婢案在时间、地点不同，不能硬合成同一人，也不能凭金丁業为所有同形补姓。",
+      "sources": [
+        "https://jsg.aks.ac.kr/dir/view?dataId=JSG_RD01533",
+        "https://sjw.history.go.kr/id/SJW-F06030140-04100",
+        "https://sjw.history.go.kr/id/SJW-F38080050-01500",
+        "https://sjw.history.go.kr/id/SJW-F39070090-01600",
+        "https://sjw.history.go.kr/id/SJW-G04050170-00400",
+        "https://sjw.history.go.kr/id/SJW-G08031280-01400"
+      ]
+    },
+    "丁丹": {
+      "decision": "hold",
+      "reason": "逆賊雲澄缘坐中称子婦丁丹，同列者有妻每占、子婦有任、庶幼；未在此断姓。AKS另有丁丹古文书人名索引，应读文书正文确定姓。现查到1884古文书全文，署款「筆 趙奴 丁丹」，同份受让人是赵户春丹；两人是分别的称名，原文未析出丁姓。前篇F32120230-01400同案列李雲澄之子之番、之大等，未给儿媳的娘家姓氏。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F32120240-00600"
+      ]
+    },
+    "丁为": {
+      "decision": "remove",
+      "reason": "泰安狱案开头两次明记李丁爲，其后同案省作丁爲；另一次指李姓上典的奴丁爲也未记丁姓。非独立完整姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F40110120-01600",
+        "https://sjw.history.go.kr/id/SJW-F40110190-01000"
+      ]
+    },
+    "丁乞": {
+      "decision": "keep",
+      "reason": "英祖二十一年高灵杀妻案原写丁乞，二十二年的丁傑推案重述前次三覆及责令具格启闻的命令，支持同一人两写。承政院原文两写并存，现行丁傑正形为丁杰。正祖十一年安东另一案件开头写朴丁乞，后称丁乞，另有索引错误连到他妻金女，不能用该案支持二字全名。乞在案内是称名用字。",
+      "sources": [
+        "https://db.history.go.kr/joseon/item/level.do?levelId=jlawb_200_0050_0020_0010_0030",
+        "https://sjw.history.go.kr/id/SJW-F21050120-01500",
+        "https://sjw.history.go.kr/id/SJW-F22110190-01900",
+        "https://sjw.history.go.kr/id/SJW-G11040070-02100",
+        "https://sjw.history.go.kr/id/SJW-G11040240-02200",
+        "https://sjw.history.go.kr/id/SJW-H28120290-01800"
+      ]
+    },
+    "丁今": {
+      "decision": "hold",
+      "reason": "英祖朝杨州弑夫案先作丁今福，次日同案写丁今；《成宗实录》另一案先具名辛丁今，再省称丁今。其余同串确指人物的用例未能证实是独立完整丁姓名。",
+      "sources": [
+        "https://archive.aks.ac.kr/histable/search.do?clspids=&eyear=&pageIndex=614&pageUnit=50&q=&srchopt1=&srchopt2=&srchopt3=&syear=",
+        "https://sillok.history.go.kr/id/kia_12404002_001",
+        "https://sjw.history.go.kr/id/SJW-A15110290-04300",
+        "https://sjw.history.go.kr/id/SJW-D03050210-01400",
+        "https://sjw.history.go.kr/id/SJW-F07110280-01300",
+        "https://sjw.history.go.kr/id/SJW-F07110290-01500",
+        "https://sjw.history.go.kr/id/SJW-G07060050-03400",
+        "https://waks.aks.ac.kr/dir/searchAchieve.aspx?curPage=390&pageSize=20&sType=&sWord=&secType=%EA%B3%A0%EC%84%9C%C2%B7%EA%B3%A0%EB%AC%B8%EC%84%9C&sort="
+      ]
+    },
+    "丁仪": {
+      "decision": "remove",
+      "reason": "经筵曹操父子一事中的丁儀为汉末中国人物，朝鲜任职条给的是都事丁儀鉉。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H03100290-01600",
+        "https://sjw.history.go.kr/id/SJW-K27100210-02900"
+      ]
+    },
+    "丁任": {
+      "decision": "hold",
+      "reason": "松禾婢丁任和具明謙妻丁任分别以身份、家属称名出现，具明謙是丈夫索引，未见丁姓身份证据；其他正文为丁任泰等。H09和H26同涉松禾婢及長連李如喜／李女喜，不同年份处理同一领域案件，两篇丁任原字均不变；此一见证完整性无法提升。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G11010150-04500",
+        "https://sjw.history.go.kr/id/SJW-H09090170-02200",
+        "https://sjw.history.go.kr/id/SJW-H26040200-01800",
+        "https://sjw.history.go.kr/id/SJW-J11090270-02500"
+      ]
+    },
+    "丁伊": {
+      "decision": "remove",
+      "reason": "明记李元明二岁女丁伊，李姓父与子女案相连；其余为私婢丁伊或尹悌興次知人物称名，未获独立具姓正例。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A17080200-00700",
+        "https://sjw.history.go.kr/id/SJW-D14090260-01800",
+        "https://sjw.history.go.kr/id/SJW-F18100210-02000",
+        "https://sjw.history.go.kr/id/SJW-G01080120-03000",
+        "https://sjw.history.go.kr/id/SJW-G01080130-03200"
+      ]
+    },
+    "丁俊": {
+      "decision": "keep",
+      "reason": "三政军职追赠名录「故出身丁俊」，同列丁哲、丁春、丁大水、丁麟、丁彦愼；另有丁俊發为不同完整条目。",
+      "sources": [
+        "https://kostma.aks.ac.kr/FamilyTree/PersonView.aspx?person_uci=&personid=pd082661",
+        "https://sjw.history.go.kr/id/SJW-D11010210-01300",
+        "https://sjw.history.go.kr/id/SJW-J14060260-00800"
+      ]
+    },
+    "丁信": {
+      "decision": "keep",
+      "reason": "承政院杀狱中的称名无法确认姓氏。韩国学资料中心所收家系另记丁俊之父为丁信，父子丁姓一致，独立支持完整姓名。",
+      "sources": [
+        "https://kostma.aks.ac.kr/FamilyTree/PersonList.aspx?bonkwan_no=&curPage=1424&mode=2&pageSize=50",
+        "https://sjw.history.go.kr/id/SJW-D04120070-00600",
+        "https://sjw.history.go.kr/id/SJW-F02120070-02600"
+      ]
+    },
+    "丁值": {
+      "decision": "hold",
+      "reason": "典狱署记「崔俊明次知丁値」，同行有礼男、金伊、今伊、德香等下人称名，未获可证明丁姓的材料。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-B07010090-00200"
+      ]
+    },
+    "丁傅": {
+      "decision": "remove",
+      "reason": "经筵汉哀帝文「丁傅爲公卿」「丁傅用事」，指丁氏、傅氏外戚两族，傅非丁姓个人之名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F11060010-01700",
+        "https://sjw.history.go.kr/id/SJW-H02090210-02400",
+        "https://sjw.history.go.kr/id/SJW-H02100110-03000",
+        "https://sjw.history.go.kr/id/SJW-K25100260-00900"
+      ]
+    },
+    "丁先": {
+      "decision": "keep",
+      "reason": "刑曹处理呈诉冒名，记楊州兺同冒用丁先之名，并说明丁先本人无应讯之事释放。两个当事人明确区分，丁先为姓名位置。另有家丁先行并非该用例。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-B09010010-00400",
+        "https://sjw.history.go.kr/id/SJW-D26110120-00800"
+      ]
+    },
+    "丁兰": {
+      "decision": "remove",
+      "reason": "《承政院日记》明说「古之丁蘭，卽漢之河內之人也」并述刻木像；其他处均援同一中国孝行事例。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F16070140-01500",
+        "https://sjw.history.go.kr/id/SJW-F50040110-02000",
+        "https://sjw.history.go.kr/id/SJW-J00090230-01700"
+      ]
+    },
+    "丁兴": {
+      "decision": "hold",
+      "reason": "仁祖六年二月.禁府有槐山罪人丁興吉，三月放送名单写丁興。名单的「吉得守」也是独立人，不应重切分。近时同类丁興吉实案构成截断疑点，尚无同案同人绝对确认，现无独立的可靠具姓丁興材料。前文A06020250-00200又记同日拿囚盧元立，后文放送名单有盧元立和丁興，是案件邻近的旁证。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A06020250-01100",
+        "https://sjw.history.go.kr/id/SJW-A06030080-01400"
+      ]
+    },
+    "丁卜": {
+      "decision": "hold",
+      "reason": "定配疏决处仅「至丁卜」且索引미결；另一疏决原案全文为姜丁卜，尚不证同人。其他是火丁／卜直之类，未得可断丁姓材料。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F04120290-01900",
+        "https://sjw.history.go.kr/id/SJW-F08060130-01000",
+        "https://sjw.history.go.kr/id/SJW-G04050280-01700"
+      ]
+    },
+    "丁叔": {
+      "decision": "hold",
+      "reason": "承政院只记叛主罪人与禮成并列的丁叔；数字长书阁1885原户口单子另有故婢祿金之子奴丁叔。另有士人以丁叔为字，未得具姓完整姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-C04070060-01900",
+        "https://sjw.history.go.kr/id/SJW-G01100040-01900"
+      ]
+    },
+    "丁吉": {
+      "decision": "hold",
+      "reason": "敦化门传书调查登记驛子丁吉，与善立、仁立、命吉等逐人称名；未得姓氏。丁吉伊另是完整文字三字，不凭其构补。另经承政院原文逐类核对，该形出现元丁吉、天丁吉、曺丁吉和丁吉伊。韩国史料丛书《葛池一里安丁吉免检报状》又有兄丁吉、弟安丁讚，明确是安丁吉；均是不同见证，不能补给敦化门驿子。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-C15060120-02800",
+        "https://sjw.history.go.kr/id/SJW-F07050240-01900",
+        "https://sjw.history.go.kr/id/SJW-K03100170-01000",
+        "https://sjw.history.go.kr/id/SJW-K14060120-01300",
+        "https://sjw.history.go.kr/id/SJW-K21080010-01700"
+      ]
+    },
+    "丁哀": {
+      "decision": "remove",
+      "reason": "争讼说「婢夫朴太元，因其女丁哀溺死」，这处丁哀是朴太元之女的称名，不能作为独立丁姓。未找到其他用例。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-C05100170-00700"
+      ]
+    },
+    "丁哲": {
+      "decision": "keep",
+      "reason": "除授追赠原文「故郡守丁哲」，同列丁俊等。丁哲猷另见联名，不影响本条。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F20100230-01300",
+        "https://sjw.history.go.kr/id/SJW-J14060260-00800"
+      ]
+    },
+    "丁善": {
+      "decision": "keep",
+      "reason": "「禁府，丁善拿囚，啓」明确处分人名。同形颜丁／善居丧、趙丁善及丁善敎来自其他事件，不能否定此条原例。可用同日档案继续核对是否有更完整写法。同年随后丁先拿案为另见文字，日期接近却缺乏同人线索，两写都保留。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D26100090-01100",
+        "https://sjw.history.go.kr/id/SJW-F08040040-02200",
+        "https://sjw.history.go.kr/id/SJW-K13020190-00900",
+        "https://sjw.history.go.kr/id/SJW-K24020080-01800"
+      ]
+    },
+    "丁固": {
+      "decision": "remove",
+      "reason": "姓名索引丁固均指汉高祖所斩的丁公。朝鲜案「石丁／固當殺之」后原文复称石丁，「實丁／固邊」则语词相邻，两者都无完整丁固。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-E02060240-01200",
+        "https://sjw.history.go.kr/id/SJW-F06120020-01200",
+        "https://sjw.history.go.kr/id/SJW-G05051230-06100"
+      ]
+    },
+    "丁坦": {
+      "decision": "keep",
+      "reason": "日记明载「丁坦指捕」，索引丁坦正文坦是案中称名；另有疏决全名记录。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F10100040-01500",
+        "https://sjw.history.go.kr/id/SJW-F11050160-01900",
+        "https://sjw.history.go.kr/id/SJW-F14050230-00700"
+      ]
+    },
+    "丁垕": {
+      "decision": "keep",
+      "reason": "多处士人联名，且「幼學張澤·盧德松·柳春遇·崔敬基·丁垕·許潗·柳春始」逐名分隔。丁垕祚另有同首全名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F01020080-04500",
+        "https://sjw.history.go.kr/id/SJW-F11090250-04000",
+        "https://sjw.history.go.kr/id/SJW-F26020020-01700"
+      ]
+    },
+    "丁埙": {
+      "decision": "keep",
+      "reason": "AKS文科亲属表第39004行明记full_name=丁壎，姓丁、本贯昌原，现行正形壎→埙。这是完整姓名，另有鄭壎不可同音相混。",
+      "sources": []
+    },
+    "丁埴": {
+      "decision": "keep",
+      "reason": "士人上疏、联名三处，尤其丁堉与丁埴同一名单两独立人，字形不同不能归一。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F34110100-01800",
+        "https://sjw.history.go.kr/id/SJW-F35080190-02100",
+        "https://sjw.history.go.kr/id/SJW-G03090050-01500"
+      ]
+    },
+    "丁堉": {
+      "decision": "keep",
+      "reason": "同一联名书「權世衡·丁堉·丁埴·金漢國」，各为完整名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G03090050-01500"
+      ]
+    },
+    "丁堣": {
+      "decision": "keep",
+      "reason": "士人联名中「李燀·丁堣·盧偰」明确独立。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F34110100-01800"
+      ]
+    },
+    "丁堥": {
+      "decision": "keep",
+      "reason": "三篇上疏分别在人名列表录丁堥，和李如杜、金後慶等并列。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D35040290-02000",
+        "https://sjw.history.go.kr/id/SJW-D38100180-03400",
+        "https://sjw.history.go.kr/id/SJW-D38100200-03400"
+      ]
+    },
+    "丁大": {
+      "decision": "hold",
+      "reason": "日记中为崔丁大、丁大翼等。韩国国学振兴院藏1893和1894土地产卖文书登记权宅户奴丁大为代权宅收受、签发者，确有人物，未明确析出丁姓。可复核入库的其他源是否可证姓。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A05030150-00600",
+        "https://sjw.history.go.kr/id/SJW-K13020080-02600"
+      ]
+    },
+    "丁太": {
+      "decision": "hold",
+      "reason": "一件杀人案是借马行动者丁太且미결，另一件配罪名单明确「靈巖校奴丁太」；只有称名，无具姓证明。另有男丁／太半。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A16020180-01900",
+        "https://sjw.history.go.kr/id/SJW-G13110210-02300",
+        "https://sjw.history.go.kr/id/SJW-H09090240-04400"
+      ]
+    },
+    "丁夫": {
+      "decision": "hold",
+      "reason": "灵岩溺水案的良女丁夫、乙今仅记称名；其他用例含「全守丁／夫妻」等跨词。未见可断丁姓的字段。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-C11100220-00700",
+        "https://sjw.history.go.kr/id/SJW-F42100280-00700"
+      ]
+    },
+    "丁奉": {
+      "decision": "remove",
+      "reason": "多处明记私奴/張胤宗奴丁奉，另一录列军士乳名式梦致、丁奉、壬戌；亦有鄭丁奉、丁奉益等不同完整记法。未证丁姓单名奉。其中張時景案同人可进一步连到前次完整记法丁奉城：两份名单相邻四人依次是私奴㗡金、私奴丁奉城、李丁乭、張取大，后一份案文依次为私奴㗡金、私奴丁奉、李丁乭、張取大。另《纲目》朝讲丁奉为中国孙吴大将。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F01060100-01400",
+        "https://sjw.history.go.kr/id/SJW-F07050240-01900",
+        "https://sjw.history.go.kr/id/SJW-F32070020-02700",
+        "https://sjw.history.go.kr/id/SJW-G13120290-03200",
+        "https://sjw.history.go.kr/id/SJW-H00080290-03300",
+        "https://sjw.history.go.kr/id/SJW-H00090230-00800",
+        "https://sjw.history.go.kr/id/SJW-H04010280-03600"
+      ]
+    },
+    "丁奎": {
+      "decision": "keep",
+      "reason": "幼學丁奎同丁義鐸、丁命說列名，两处各见独立二字；丁奎年索引确有错短，但独立本例充分。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G03070270-02100",
+        "https://sjw.history.go.kr/id/SJW-G11020210-02500",
+        "https://sjw.history.go.kr/id/SJW-K41040090-00000"
+      ]
+    },
+    "丁姬": {
+      "decision": "remove",
+      "reason": "承政院诸命中为汉哀帝生母及丁姬冢。另查到韩国映像资料院所载现代演员的正式艺名丁姬，资料另列趙英姬。本轮沿用历史人物完整姓名范围，演员艺名存证，不作为朝鲜历史人物本名收录。",
+      "sources": [
+        "https://db.history.go.kr/contemp/level.do?levelId=ma_016_0590_0400&types=o",
+        "https://sjw.history.go.kr/id/SJW-D12110270-01700",
+        "https://sjw.history.go.kr/id/SJW-H02090280-02700",
+        "https://sjw.history.go.kr/id/SJW-I11050030-03500",
+        "https://sjw.history.go.kr/id/SJW-K25110100-04500",
+        "https://sjw.history.go.kr/id/SJW-K25110160-03300",
+        "https://www.kmdb.or.kr/db/per/00006773"
+      ]
+    },
+    "丁孙": {
+      "decision": "hold",
+      "reason": "旧案列丁孫及母愛日，礼山另一人为洪秉觀之奴丁孫；另多武丁／孫子及金丁孫等长串，未获可断独立丁姓。",
+      "sources": [
+        "https://archive.aks.ac.kr/histable/search.do?clspids=&eyear=&pageIndex=488&pageUnit=50&q=&srchopt1=&srchopt2=&srchopt3=&syear=",
+        "https://sjw.history.go.kr/id/SJW-D07040110-01600",
+        "https://sjw.history.go.kr/id/SJW-F19060090-02800",
+        "https://sjw.history.go.kr/id/SJW-H10090030-01800",
+        "https://sjw.history.go.kr/id/SJW-H32070080-02200"
+      ]
+    },
+    "丁寿": {
+      "decision": "keep",
+      "reason": "幼學联名「丁海觀·丁壽·羅彦孝」独立；丁壽憲/丁守憲另案是三字同人异写。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F31030140-02100",
+        "https://sjw.history.go.kr/id/SJW-G20070010-01200"
+      ]
+    },
+    "丁封": {
+      "decision": "remove",
+      "reason": "魏、汉战事语境与孫異并列的丁封为孙吴将领；无标记处紫金丁为药名，封入是动词。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-C02070300-00700",
+        "https://sjw.history.go.kr/id/SJW-H04010280-03600"
+      ]
+    },
+    "丁尚": {
+      "decision": "keep",
+      "reason": "上谕「若昔丁尙，爲已資窮經僉使，依徐好進例，特授守令」指昔日因射艺受优遇的武弁，名字居独立主语位。另有丁尙俊、丁尙宮、餘丁／尙等异义同形，未找到可把武弁例判为其截片的同人证据。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A10110090-00300",
+        "https://sjw.history.go.kr/id/SJW-C01070110-00300",
+        "https://sjw.history.go.kr/id/SJW-F46030290-01100"
+      ]
+    },
+    "丁尼": {
+      "decision": "hold",
+      "reason": "鞫廳处琼案三次指转交婴儿给妙香的丁尼；同组语境为僧人、某僧、妙香，尼有身份后缀嫌疑。没有具姓全名或可断尼为给名的证据。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D02110060-01600"
+      ]
+    },
+    "丁巖": {
+      "decision": "hold",
+      "reason": "三处均是结城奴丁巖同类配罪列表，没有丁姓身份证据。未以巖字归并到岩。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H05080110-02400",
+        "https://sjw.history.go.kr/id/SJW-H07040120-01700"
+      ]
+    },
+    "丁巾": {
+      "decision": "hold",
+      "reason": "兵曹原奏「私奴丁巾稱名人」，索引미결，未获补姓或丁姓个案。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F04080020-00800"
+      ]
+    },
+    "丁彦": {
+      "decision": "keep",
+      "reason": "承政院这一处属丁彦琢的一部分，不能作正证。东国大学佛教学术院的朝鲜时代佛书人名数据库另列独立的정언(丁彦)，与后项鄭彦水分立。",
+      "sources": [
+        "https://kabc.dongguk.edu/budna/content/item?cate=sidae&dataId=&depth=3&itemId=&upPath=16%5E1604%5EBHKOO_1604_A",
+        "https://sjw.history.go.kr/id/SJW-A01100120-01100"
+      ]
+    },
+    "丁彬": {
+      "decision": "keep",
+      "reason": "北营二军堡军士名册用丁彬作完整条目，与一金并列。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F00090270-02500"
+      ]
+    },
+    "丁得": {
+      "decision": "keep",
+      "reason": "《刑曹启目》以尚州牧丁得为打杀僧有曄案主名，区别于同形的趙丁得或由军名截出的字符串。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G23080050-02600"
+      ]
+    },
+    "丁心": {
+      "decision": "keep",
+      "reason": "刑案以小妻丁心与本妻莫禮分列，反复用这个称名指实际的证言相关者。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G02100220-01000",
+        "https://sjw.history.go.kr/id/SJW-G02100220-01300"
+      ]
+    },
+    "丁必": {
+      "decision": "keep",
+      "reason": "庆州刑案首称罪人丁必并载其妹连伊，另一案兵曹明确称私奴丁必称名人。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F13110180-02000",
+        "https://sjw.history.go.kr/id/SJW-F14060040-00800"
+      ]
+    },
+    "丁志": {
+      "decision": "remove",
+      "reason": "唯一独立标记处的丁志后紧接半行腐缺。一前一后同次药房轮值的医官方泰輿、許礈、李以楷、鄭允協、吳道炯、鄭允說附近具名丁志泰，可还原腐损条目。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F46120190-02400",
+        "https://sjw.history.go.kr/id/SJW-F46120210-02200",
+        "https://sjw.history.go.kr/id/SJW-F46120230-01900",
+        "https://zh.wikisource.org/wiki/承政院日記/英祖/四十八年/正月"
+      ]
+    },
+    "丁恦": {
+      "decision": "keep",
+      "reason": "上疏具名名单以丁恦与前后各完整姓名分隔。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D35040290-02000"
+      ]
+    },
+    "丁悏": {
+      "decision": "keep",
+      "reason": "以谷城折衝丁悏录赈捐，与其他折衝、闲良分列。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G11050230-01500"
+      ]
+    },
+    "丁悠": {
+      "decision": "keep",
+      "reason": "《靈光鄕案》书影第13页的名次录独立列主簿丁悠。承政院未见该名，乡案是独立正证。",
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/6/66/CNTS-00047983149_%E9%9D%88%E5%85%89%E9%84%95%E6%A1%88._%E4%B8%8A%2C_%E4%B8%8B-_%E5%A7%9C%E5%A4%A7%E8%AA%AA_%E7%B7%A8.pdf#page=13"
+      ]
+    },
+    "丁惟": {
+      "decision": "keep",
+      "reason": "传曰赐弓矢予㐚足万户丁惟。独立韩国人名，有别于丁惟愼等。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A24060050-00200"
+      ]
+    },
+    "丁慎": {
+      "decision": "remove",
+      "reason": "三个正文用例分别是丁愼道、丁愼學、丁愼謙；现行正形下无两字独立索引或正文见证，也未见独立韩国全名正证。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F11110290-02100",
+        "https://sjw.history.go.kr/id/SJW-F20100230-01300",
+        "https://sjw.history.go.kr/id/SJW-F48010250-03300"
+      ]
+    },
+    "丁才": {
+      "decision": "keep",
+      "reason": "义禁处置列有别监次知丁才，区别于另一处的金丁才。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F40120150-00600"
+      ]
+    },
+    "丁敏": {
+      "decision": "keep",
+      "reason": "刑案称成渙奴丁敏、恶先等，作为实际当事人完整称名，与丁敏道无涉。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-B04071190-00600"
+      ]
+    },
+    "丁斗": {
+      "decision": "keep",
+      "reason": "海州李從奉案判词将丁斗作为提供消息的人。《审理录》法制处刊译亦明确作정두(丁斗)，虽原承政院索引미결，文本语法及对校都支持完整称名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G09070220-01600",
+        "https://www.moleg.go.kr/mpbleg/mpblegInfo.mo?mid=a10402020000&mn=08&mpb_leg_pst_seq=125235&yr=1969"
+      ]
+    },
+    "丁日": {
+      "decision": "keep",
+      "reason": "兵曹陈述寺奴丁日称名人于差备门外击铮，是独立人名。其他军丁日日等用法无关。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D15090060-00600"
+      ]
+    },
+    "丁春": {
+      "decision": "keep",
+      "reason": "朝鲜赠职名单明确故判官丁春，与丁哲、丁大水分列。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-J14060260-00800"
+      ]
+    },
+    "丁晳": {
+      "decision": "keep",
+      "reason": "丁晳与裵緯同列为儒生争议当事人，正文反复称全名。偶发地名索引不抵销人名正证。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-B06060100-01200",
+        "https://sjw.history.go.kr/id/SJW-B06060210-00800"
+      ]
+    },
+    "丁月": {
+      "decision": "keep",
+      "reason": "公洪道兵使状启具名永同县私婢丁月，并交代溺死。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F11050250-02400"
+      ]
+    },
+    "丁杭": {
+      "decision": "keep",
+      "reason": "礼曹引用灵光幼学丁杭的立嗣诉状，并详述其同姓宗亲关系。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H31110060-01100"
+      ]
+    },
+    "丁杰": {
+      "decision": "keep",
+      "reason": "原字丁傑，英祖朝高灵杀妻案, 明确为私奴当事人。另有独立朝鲜武将丁傑。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F22110170-01200",
+        "https://sjw.history.go.kr/id/SJW-F22110190-01900",
+        "https://www.hiks.or.kr/HonamHeritage/20/read/627"
+      ]
+    },
+    "丁树": {
+      "decision": "keep",
+      "reason": "署名名单在金涑、羅命述之间独立列丁樹，按现行规范写丁树。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H11040220-02500"
+      ]
+    },
+    "丁根": {
+      "decision": "remove",
+      "reason": "唯一蓝标丁根出自刑曹同一段的省姓，前文反复完整称林丁根，且次日记载仍全称林丁根。其余中字串在丁根吉、柳丁根中。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H28120290-01800",
+        "https://sjw.history.go.kr/id/SJW-H31030210-01600",
+        "https://sjw.history.go.kr/id/SJW-I15050120-01400",
+        "https://sjw.history.go.kr/id/SJW-I15050130-01800",
+        "https://sjw.history.go.kr/id/SJW-K11030100-02100"
+      ]
+    },
+    "丁檍": {
+      "decision": "keep",
+      "reason": "上疏独立具名幼学臣丁檍。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G03070270-02100"
+      ]
+    },
+    "丁櫋": {
+      "decision": "keep",
+      "reason": "殿讲名次中幼学丁櫋居次并受纸笔墨赐物。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D04120150-00600"
+      ]
+    },
+    "丁民": {
+      "decision": "keep",
+      "reason": "玉工丁民单独记名；另一刑案纸牌也记录花昌君奴丁民为名者。有独立正证，另案崔丁民的省姓无碍。",
+      "sources": [
+        "https://kostma.aks.ac.kr/dic/dicViewIdu.aspx?dicType=spc&searchid=IDU_B6_000094",
+        "https://sjw.history.go.kr/id/SJW-B02040170-01000",
+        "https://sjw.history.go.kr/id/SJW-D04120110-00600"
+      ]
+    },
+    "丁水": {
+      "decision": "keep",
+      "reason": "内司诉讼明记丁水是改用的完整姓名，并以守成之良妻丁水登记于两年帐籍。另有丁水, 只在风水和丁水龙里的词组无碍。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D11110030-02500"
+      ]
+    },
+    "丁汉": {
+      "decision": "remove",
+      "reason": "同案明记丁允祥、徐慶淳，后分别以丁漢、徐漢及丁哥称呼，属于姓接汉子的代称。另案用丁漢回指具名的丁斗星。其他命中为丁漢柱、丁漢明、金丁漢、丁漢燮等截片。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H19100290-01800",
+        "https://sjw.history.go.kr/id/SJW-H21070170-03200",
+        "https://sjw.history.go.kr/id/SJW-K16080290-02900"
+      ]
+    },
+    "丁泗": {
+      "decision": "keep",
+      "reason": "丁尚億申诉父泗被杖致死，正文同段具名丁泗，父子姓氏相符。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-C11010010-01100"
+      ]
+    },
+    "丁泰": {
+      "decision": "keep",
+      "reason": "案件载致绩妻之兄弟丁泰，另一案独立记私奴丁泰。区别于丁泰运等。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D43100200-03200",
+        "https://sjw.history.go.kr/id/SJW-G07060220-03000"
+      ]
+    },
+    "丁浚": {
+      "decision": "keep",
+      "reason": "唯一两字全称见高宗五年铨政任丁浚为正言。同代有持平、后来正言丁浚敎，本次尚无同一任官的完整并文证明前者必脱一字，保留原档独立全称。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K05120240-03200",
+        "https://sjw.history.go.kr/id/SJW-K18040240-02000"
+      ]
+    },
+    "丁润": {
+      "decision": "keep",
+      "reason": "授丁潤副司果，又列德津万户丁潤面奏职姓名，同丁潤璞等可分。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D40070180-01400",
+        "https://sjw.history.go.kr/id/SJW-F01080110-03100"
+      ]
+    },
+    "丁潭": {
+      "decision": "remove",
+      "reason": "本条仅在东晋刘超、钟雅、荀崧、华恒同朝人物的经筵讲说中出现，所引丁潭属东晋，无独立韩国正证。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H04080220-00900"
+      ]
+    },
+    "丁灿": {
+      "decision": "keep",
+      "reason": "礼宾寺主簿丁燦亲自启奏，另一朝典礼以同字全名任假提调，按现行规范写丁灿。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-B02010110-00700",
+        "https://sjw.history.go.kr/id/SJW-D02020160-00500"
+      ]
+    },
+    "丁炫": {
+      "decision": "keep",
+      "reason": "朝鲜官员，实任守门将，后见任永登万户。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-C07010070-01700",
+        "https://sjw.history.go.kr/id/SJW-C10070280-01100"
+      ]
+    },
+    "丁炯": {
+      "decision": "keep",
+      "reason": "军官叙用名单独立载习读丁炯，正文和索引同形。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A20120010-01000"
+      ]
+    },
+    "丁烱": {
+      "decision": "keep",
+      "reason": "义禁府以丁烱元情办理审讯，正文异写与目录一致。与丁炯各有独立实录，其为同人或不同人不影响完整写法并存。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-C14020110-00900"
+      ]
+    },
+    "丁烳": {
+      "decision": "keep",
+      "reason": "上疏签名列中按独立人名条目收入丁烳。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D35040290-02000"
+      ]
+    },
+    "丁焕": {
+      "decision": "keep",
+      "reason": "宁川书院名单具名中庙朝名贤都事丁煥，按现行规范写丁焕。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F02040230-02400"
+      ]
+    },
+    "丁焞": {
+      "decision": "keep",
+      "reason": "义禁府列济州定配罪人并分别改配，丁焞为独立人名且目的地为康津。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A06050270-00200"
+      ]
+    },
+    "丁焰": {
+      "decision": "keep",
+      "reason": "所载《行状》由丁焰撰，原文明记焰为丁熿再从弟。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D34100050-02300"
+      ]
+    },
+    "丁煌": {
+      "decision": "keep",
+      "reason": "吏曹有明确的丁煌为礼宾别提。另一军事题名丁煌校作丁煜，不影响此前和其他任官用例。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D08010080-01600",
+        "https://sjw.history.go.kr/id/SJW-D24080270-01900"
+      ]
+    },
+    "丁煜": {
+      "decision": "keep",
+      "reason": "武科及第名单中同时有正文字形丁煜和校勘复核。独立的《密城朴氏遷齋公派譜》卷二第96页同见婿名丁煜且具本贯靈光。",
+      "sources": [
+        "https://doil.mireene.co.kr/0004-m-park-donje-jokbo/milsungpark2008.pdf#page=96",
+        "https://sjw.history.go.kr/id/SJW-D24080270-01900"
+      ]
+    },
+    "丁熠": {
+      "decision": "keep",
+      "reason": "军政任官名单中丁熠付副司果，和相邻独立姓名列举。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D40090140-01200"
+      ]
+    },
+    "丁熽": {
+      "decision": "keep",
+      "reason": "明确记为出身丁熽，后任格浦万户。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-C07010070-01700",
+        "https://sjw.history.go.kr/id/SJW-C14070110-01000"
+      ]
+    },
+    "丁熿": {
+      "decision": "keep",
+      "reason": "朝鲜名贤故舍人丁熿，乙巳士祸被窜而卒，记载又详述其赠谥。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D34031250-02400",
+        "https://sjw.history.go.kr/id/SJW-D34100050-02300"
+      ]
+    },
+    "丁燧": {
+      "decision": "keep",
+      "reason": "申疏署名名单独立列作丁燧。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F01100120-03300"
+      ]
+    },
+    "丁爱": {
+      "decision": "keep",
+      "reason": "刑案供称丁愛，另一案开篇以青阳私婢丁愛为案主，支持其作为完整称名入库。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G07060280-02900",
+        "https://sjw.history.go.kr/id/SJW-G22050220-04000"
+      ]
+    },
+    "丁玉": {
+      "decision": "keep",
+      "reason": "庆尚监司灾亡奏报以「防軍丁玉」和居地登记，独立于江陵私婢同名和丁玉亨、丁玉三。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-B04120040-00600",
+        "https://sjw.history.go.kr/id/SJW-F41080050-01900"
+      ]
+    },
+    "丁珥": {
+      "decision": "keep",
+      "reason": "乔桐围篱交接独立具名内官丁珥。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A15030250-00500"
+      ]
+    },
+    "丁琢": {
+      "decision": "keep",
+      "reason": "士人联名和另一篇名单分别明确书作丁琢。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F01020080-04500",
+        "https://sjw.history.go.kr/id/SJW-F01060110-03100"
+      ]
+    },
+    "丁瑊": {
+      "decision": "keep",
+      "reason": "上疏逐人列名，丁瑊与上文异姓同名鄭瑊各自分隔。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H08060200-03400"
+      ]
+    },
+    "丁瑗": {
+      "decision": "keep",
+      "reason": "长书阁藏中宗二十年别给文记原文末署「筆執 孫婿 幼學 丁瑗」，姓名、身份与笔执角色分别列明。",
+      "sources": [
+        "https://jsg.aks.ac.kr/dir/view?dataId=ANC_G002%2BAKS%2BKSM-XE.1525.0000-20101008.B021a_033_00186_XXX"
+      ]
+    },
+    "丁瑨": {
+      "decision": "keep",
+      "reason": "《高丽史》高宗三十年七月，高丽遣丁瑨、柳卿老出使蒙古，两人各自具名。",
+      "sources": [
+        "https://db.history.go.kr/goryeo/itemLevelKrList.do?itemId=kr&parentId=kr_023r_0130_0060&types=r"
+      ]
+    },
+    "丁瑾": {
+      "decision": "keep",
+      "reason": "同一上疏姓名名单明确分隔「丁瑾·丁琢」，为两个姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F01020080-04500"
+      ]
+    },
+    "丁生": {
+      "decision": "keep",
+      "reason": "刑曹案牍根脚问名，案犯明确自报会宁府寺奴丁生，公文接续以其本名处置。另一兄弟诉状并记丁生与兄丁福。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A04090200-02100",
+        "https://sjw.history.go.kr/id/SJW-A04100090-00600",
+        "https://sjw.history.go.kr/id/SJW-D01010170-02100"
+      ]
+    },
+    "丁甲": {
+      "decision": "keep",
+      "reason": "名册奏报列「戊申出征人等職姓名」并明确甲山人丁甲，录奴役且免贱。《正祖实录》另记茂山寺奴丁甲的赐资免贱；两载籍贯不同，按各文记载。",
+      "sources": [
+        "https://sillok.history.go.kr/id/kva_11203023_001",
+        "https://sillok.history.go.kr/id/wva_11203023_001",
+        "https://sjw.history.go.kr/id/SJW-G12030270-02100"
+      ]
+    },
+    "丁男": {
+      "decision": "keep",
+      "reason": "既有 v062 裁定取得独立人名正证。刑曹上言及《光海君日记》相关国鞫记本人供招；瓮匠金丁男的省称和军役语词为不同用例。",
+      "sources": [
+        "https://sillok.history.go.kr/id/woa_11202029_001",
+        "https://sjw.history.go.kr/id/SJW-A07040220-00600",
+        "https://sjw.history.go.kr/id/SJW-D30040030-00700"
+      ]
+    },
+    "丁白": {
+      "decision": "keep",
+      "reason": "承政院另见往十里良女称名。高丽忠穆王二年瑞山文殊寺腹藏发愿文另有完整同名，丁白与丁錢祐、丁仁甫、丁充林、丁龍同笔同姓列录，朝鲜私案的称名不影响高丽同名。",
+      "sources": [
+        "https://db.history.go.kr/id/gsko_014_0310",
+        "https://sjw.history.go.kr/id/SJW-F40040280-01100",
+        "https://sjw.history.go.kr/id/SJW-F40050050-01900",
+        "https://sjw.history.go.kr/id/SJW-G11040240-02300"
+      ]
+    },
+    "丁石": {
+      "decision": "keep",
+      "reason": "同案《审理录》与承政院判词独立书作丁石，被告朴二石同文分列。其他案的金、田、高姓丁石不能据字串补到这名死者。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F38100120-00500",
+        "https://sjw.history.go.kr/id/SJW-G08031250-11300",
+        "https://sjw.history.go.kr/id/SJW-G08050290-06600",
+        "https://sjw.history.go.kr/id/SJW-G08070140-04200",
+        "https://www.moleg.go.kr/mpbleg/mpblegInfo.mo?mid=a10402020000&mpb_leg_pst_seq=125213"
+      ]
+    },
+    "丁硕": {
+      "decision": "remove",
+      "reason": "唯一索引丁碩正文为丁賓臣，是经筵读朱熹书信；其余正文均为丁碩弼、丁碩燾等三字姓名内部。未获独立完整韩国同名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A11080200-00300",
+        "https://sjw.history.go.kr/id/SJW-D04080180-00300",
+        "https://sjw.history.go.kr/id/SJW-F09050160-02900"
+      ]
+    },
+    "丁礼": {
+      "decision": "hold",
+      "reason": "丁禮也是官府随从职役称谓。在朝鲜放释名单则和武金、四月、永建并列，确指一名当事人；现有证据仍不足以认定这是具姓全名。",
+      "sources": [
+        "https://encykorea.aks.ac.kr/Article/E0050150",
+        "https://sjw.history.go.kr/id/SJW-F07050240-01900",
+        "https://sjw.history.go.kr/id/SJW-F11020020-03800"
+      ]
+    },
+    "丁祖": {
+      "decision": "remove",
+      "reason": "承政院唯一命中「氷丁祖」校勘为「氷丁租」，是钱粮租项，未找到独立韩国同名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K11120180-00900"
+      ]
+    },
+    "丁福": {
+      "decision": "keep",
+      "reason": "刑曹・全南监司独立具名为賊人丁福，另见金沟丁生呈状写其兄丁福，皆为具体韩国人。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-B02070080-01000",
+        "https://sjw.history.go.kr/id/SJW-B02070090-01000",
+        "https://sjw.history.go.kr/id/SJW-D01010170-02100"
+      ]
+    },
+    "丁箕": {
+      "decision": "keep",
+      "reason": "名单中「丁洪燮·丁箕·丁奎燮」各有分隔。其余丁箕敎等三字同首另计。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K15010250-03200"
+      ]
+    },
+    "丁继": {
+      "decision": "remove",
+      "reason": "唯一未决索引后紧接缺文。十日前及该司多份公文明写丁繼榮，反复与朴承龍、李柱箕连列。资料已支持缺字截断，无独立韩国同名正证。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-B04060010-01000",
+        "https://sjw.history.go.kr/id/SJW-B07120170-01300",
+        "https://sjw.history.go.kr/id/SJW-B07120270-01300"
+      ]
+    },
+    "丁至": {
+      "decision": "keep",
+      "reason": "《宣祖实录》宣祖三十年十月十三，任用龙安县监丁至，正证独立于承政院「閑丁／至貴」的跨词。",
+      "sources": [
+        "https://sillok.history.go.kr/id/kna_13010013_007",
+        "https://sjw.history.go.kr/id/SJW-D41100120-02500"
+      ]
+    },
+    "丁良": {
+      "decision": "keep",
+      "reason": "晋州平居洞六号墓所刻高丽罗州丁氏家门人物丁良，有独立墓志研究与现场说明。承政院自身丁良佐属另一完整姓名。",
+      "sources": [
+        "https://clik.nanet.go.kr/clikr-collection/policyinfo/61/687/2018/CLIKC21467979434436459_attach_4.pdf#page=8",
+        "https://sjw.history.go.kr/id/SJW-D33020200-00300"
+      ]
+    },
+    "丁若": {
+      "decision": "remove",
+      "reason": "原姓名节点末位明有缺字码 KC00706；索引缓存只拼可见文字才剩丁若。正文其余用途为閑丁若不足等跨词，或丁若璜等三字名，未见独立二字全名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A14070160-01400",
+        "https://sjw.history.go.kr/id/SJW-H27110030-02100"
+      ]
+    },
+    "丁衍": {
+      "decision": "keep",
+      "reason": "科举资料父栏具名与韩国学资料中心官网家系「丁子伋，父丁衍」相合。",
+      "sources": [
+        "https://kostma.aks.ac.kr/FamilyTree/PersonList.aspx?bonkwan_no=&curPage=709&mode=1&pageSize=100"
+      ]
+    },
+    "丁说": {
+      "decision": "keep",
+      "reason": "刑曹三人分别独立具名庾翮、庾錫大、丁說，要求三人均拿来取招。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D05040120-00400"
+      ]
+    },
+    "丁谓": {
+      "decision": "remove",
+      "reason": "承政院指北宋真宗时丁謂，与寇準、王欽若相关。《朝鲜王朝实录》也明说其为宋人，未获完整韩国同名。",
+      "sources": [
+        "https://sillok.history.go.kr/id/kia_11003028_002",
+        "https://sillok.history.go.kr/id/kia_12410027_003",
+        "https://sjw.history.go.kr/id/SJW-D07040100-02000",
+        "https://sjw.history.go.kr/id/SJW-D25071180-01400",
+        "https://sjw.history.go.kr/id/SJW-F02060210-01900"
+      ]
+    },
+    "丁谧": {
+      "decision": "remove",
+      "reason": "经筵论魏晋风俗，丁謐与曹魏鄧颺并称，未获完整韩国同名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H03120210-02800"
+      ]
+    },
+    "丁还": {
+      "decision": "keep",
+      "reason": "朝廷京畿蒙放名册独立列丁還、金英道、金起賢，符合该案姓名字段。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-C04070070-01500"
+      ]
+    },
+    "丁郎": {
+      "decision": "hold",
+      "reason": "还乡婢女名籍记东莱婢丁郞，同行银节、爱堂等按婢名称呼，索引未决，未见可断丁姓的原源。",
+      "sources": [
+        "https://archive.aks.ac.kr/histable/search.do?clspids=&eyear=&pageIndex=607&pageUnit=50&q=&srchopt1=&srchopt2=&srchopt3=&syear=",
+        "https://sjw.history.go.kr/id/SJW-F45040180-04800"
+      ]
+    },
+    "丁锡": {
+      "decision": "keep",
+      "reason": "朝廷除授名单「丁錫爲持平」，姓名与官职边界明确。其他成串赐予语句另计。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F30120280-00900"
+      ]
+    },
+    "丁键": {
+      "decision": "keep",
+      "reason": "追赠名册「故直長丁鍵贈持平」，与丁希孟、金商礪等分列。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H07090250-01100"
+      ]
+    },
+    "丁镐": {
+      "decision": "keep",
+      "reason": "义禁府正式配罪公文具名丁鎬，其父子关系另一件公文已明记丁碩弼父丁鎬。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A11050160-00500",
+        "https://sjw.history.go.kr/id/SJW-A11080200-00300"
+      ]
+    },
+    "丁随": {
+      "decision": "hold",
+      "reason": "灾亡名单是洪川私婢丁隨与姜周香并列，仅一次未决索引，未见可断丁姓的独立更完整名籍。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K25120280-02500"
+      ]
+    },
+    "丁鸣": {
+      "decision": "keep",
+      "reason": "名册「李儒筌·丁鳴·丁學祥·李儒岳」明确分为四人。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H00070190-02500"
+      ]
+    },
+    "丁鸿": {
+      "decision": "remove",
+      "reason": "承政院独立人名皆为东汉丁鴻，有明帝、袁安、竇憲等上下文；韩国人命中均为丁鴻鎭、丁鴻仁等三字姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F11060170-01400",
+        "https://sjw.history.go.kr/id/SJW-H03040020-01700",
+        "https://sjw.history.go.kr/id/SJW-H34050250-02600",
+        "https://sjw.history.go.kr/id/SJW-K28020170-02900"
+      ]
+    },
+    "丁麟": {
+      "decision": "keep",
+      "reason": "忠节人物追赠名录列「故部將丁麟」，丁哲、丁春、丁俊各为另一姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-J14060260-00800"
+      ]
+    },
+    "丁龙": {
+      "decision": "keep",
+      "reason": "高丽忠穆王二年瑞山文殊寺腹藏发愿文明确将丁龍与其他丁姓家人并列；承政院高宗朝松木案亦具名讯问山直丁龍。另案的白時萬子丁龍和李家奴丁龍分别存证。",
+      "sources": [
+        "https://db.history.go.kr/id/gsko_014_0310",
+        "https://sjw.history.go.kr/id/SJW-D29030140-01100",
+        "https://sjw.history.go.kr/id/SJW-F21020150-01300",
+        "https://sjw.history.go.kr/id/SJW-K24010300-01600"
+      ]
+    },
+    "丁寅": {
+      "decision": "keep",
+      "reason": "官修科举人物记录中丁克仁的父栏为丁寅；承政院丁寅植不是该人。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-J03080040-00800"
+      ]
+    },
+    "丁晖": {
+      "decision": "keep",
+      "reason": "科举资料亲属字段原写丁暉。《任实郡志》亦详载其为典牲署主簿、丁世明之父及丁煥之祖。",
+      "sources": [
+        "https://www.imsil.go.kr/images/01_potal/file/sub05/imsil_gunji03.pdf#page=39"
+      ]
+    },
+    "丁淑": {
+      "decision": "keep",
+      "reason": "科举人物资料父栏明确为丁淑。承政院的临淄佥使丁淑燾则为另一个完整字段。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D07070210-00200",
+        "https://sjw.history.go.kr/id/SJW-F33020230-01100"
+      ]
+    },
+    "丁湖": {
+      "decision": "keep",
+      "reason": "科举亲属姓名字段记丁湖；申㴐夫人的墓碑资料亦明确她是内禁卫司直丁湖之女。",
+      "sources": [
+        "https://dh.aks.ac.kr/~heritage/wiki/index.php/신면공_정부인_영광정씨_화관비"
+      ]
+    },
+    "丁琦": {
+      "decision": "keep",
+      "reason": "科举亲属姓名字段确证丁琦。韩国学中央研究院《译注朝鲜王朝实录》记别提丁琦之女为辛應時妻。",
+      "sources": [
+        "https://waks.aks.ac.kr/rsh/dir/rview.aspx?dataID=AKS-2013-CKD-1240001_DIC%4010000832&rshID=AKS-2013-CKD-1240001"
+      ]
+    },
+    "丁璇": {
+      "decision": "keep",
+      "reason": "官方文科中式者姓名字段写丁璿、姓丁，按现行正形为丁璇。",
+      "sources": []
+    },
+    "丁艮": {
+      "decision": "keep",
+      "reason": "《世宗实录》世宗二十三年七月初二日任丁艮为佥知中枢院事。",
+      "sources": [
+        "https://sillok.history.go.kr/id/kda_12307002_002"
+      ]
+    },
+    "丁赞": {
+      "decision": "keep",
+      "reason": "原写丁贊。《世譜要略》列其子光甫，朝鲜绅士大同谱载其为灵城君，具完整韩国姓名。",
+      "sources": [
+        "https://db.history.go.kr/id/im_109_01262",
+        "https://jsg.aks.ac.kr/dir/view?dataId=ANC_G002%2BAKS%2BKSM-XG.1628.0000-20101008.B017a_028_00143_YYY"
+      ]
+    }
+  },
+  "previous_local_correction": {
+    "name": "任叔子",
+    "decision": "remove",
+    "reason": "纯祖二十八年五月初一令书中的“任叔子於江漢”用羊祜镇守荆州的典故。任是任用的动词，叔子是羊祜的字。受命的乔桐水使在篇首具名为李鍾英。",
+    "sources": [
+      "https://sjw.history.go.kr/id/SJW-H28050010-03100",
+      "https://zh.wikisource.org/wiki/晉書/卷034#羊祜"
+    ]
+  }
+}
