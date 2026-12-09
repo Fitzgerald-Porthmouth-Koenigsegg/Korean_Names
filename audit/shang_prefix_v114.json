@@ -1,0 +1,1346 @@
+{
+  "date": "2026-12-10",
+  "version": "v114",
+  "scope": 162,
+  "counts": {
+    "hold": 23,
+    "remove": 15,
+    "keep": 124
+  },
+  "source": "承政院日记 20221103 官方 XML、原索引、榜目和相关独立文献",
+  "article_count": 1896507,
+  "removed": [
+    "尚一",
+    "尚丁",
+    "尚业",
+    "尚严",
+    "尚今",
+    "尚保",
+    "尚傅",
+    "尚军",
+    "尚发",
+    "尚可喜",
+    "尚叶",
+    "尚命",
+    "尚喆",
+    "尚在",
+    "尚太",
+    "尚孙",
+    "尚已",
+    "尚式",
+    "尚得",
+    "尚得越",
+    "尚愚先",
+    "尚旺",
+    "尚月",
+    "尚未",
+    "尚梅",
+    "尚楚",
+    "尚每",
+    "尚父子",
+    "尚特",
+    "尚珏",
+    "尚男",
+    "尚番",
+    "尚立",
+    "尚能",
+    "尚虑",
+    "尚要",
+    "尚述",
+    "尚郁"
+  ],
+  "added": [],
+  "outcomes": {
+    "尚一": {
+      "decision": "hold",
+      "reason": "盗银案、钟阁失火案和渭原配所记为人，但所核原文未确认这些人物以尚为姓。别篇同形有周尚一、韩尚一、白尚一等的省称，周尚一案可按色吏与同一处罚对应。另有1727年土地买卖文书记寺僧尚一为见证人，该条使用法名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-B08010030-01100",
+        "https://sjw.history.go.kr/id/SJW-D11010230-02200",
+        "https://sjw.history.go.kr/id/SJW-F45110130-02700",
+        "https://sjw.history.go.kr/id/SJW-F45110170-00700",
+        "https://sjw.history.go.kr/id/SJW-G14070120-02500",
+        "https://www.hiks.or.kr/attach/periodical/pdf/4.pdf#page=582"
+      ]
+    },
+    "尚丁": {
+      "decision": "remove",
+      "reason": "所有命中皆为宜宁朴民丁一案。原文称尚丁被其叔与其兄所缚殴，且为同堂相戕，属朴家案内省姓，未见独立尚姓同名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H28120290-01800",
+        "https://sjw.history.go.kr/id/SJW-H31030220-01800"
+      ]
+    },
+    "尚业": {
+      "decision": "hold",
+      "reason": "独立称呼出现在私婢等身份记录中，能识别当地人物，但缺全名边界和姓氏证据。与朴、金、皮、边等冠姓姓名分别判断。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F03110230-00900"
+      ]
+    },
+    "尚东九": {
+      "decision": "keep",
+      "reason": "本地儒生联名中的完整姓名，与尚东旭并列。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H23070250-02700"
+      ]
+    },
+    "尚东元": {
+      "decision": "keep",
+      "reason": "本地儒生联名中的完整姓名，旁列宋日辉和朴思荣。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H01070040-03000"
+      ]
+    },
+    "尚东圭": {
+      "decision": "keep",
+      "reason": "考试等第条明载幼学尙東圭、父休泽。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G19090010-03000"
+      ]
+    },
+    "尚东奎": {
+      "decision": "keep",
+      "reason": "承政院本国事务独立以尙東奎记名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G10120220-02400"
+      ]
+    },
+    "尚东旭": {
+      "decision": "keep",
+      "reason": "联名中的完整姓名，与尚东九、尚愉容等并列。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H23070250-02700"
+      ]
+    },
+    "尚东耆": {
+      "decision": "keep",
+      "reason": "原文赠官列尚禹铉三代，其中有故通德尙東耆，有同姓亲属关系。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K19100230-01800"
+      ]
+    },
+    "尚东范": {
+      "decision": "keep",
+      "reason": "上疏幼学名单署尙東範全名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G00090260-01700"
+      ]
+    },
+    "尚东运": {
+      "decision": "keep",
+      "reason": "上疏幼学名单署尙東運全名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G00090260-01700"
+      ]
+    },
+    "尚严": {
+      "decision": "remove",
+      "reason": "原标名的诸葛亮治蜀尙嚴指崇尚严政。另几处未决索引同为从严主张，如朴师洙一切以尙嚴爲主、尙嚴之意、一向尙嚴，均为词语。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F10110030-02200",
+        "https://sjw.history.go.kr/id/SJW-F04070130-02100"
+      ]
+    },
+    "尚乃显": {
+      "decision": "keep",
+      "reason": "西营入直哨官原文署尙乃顯。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G15070120-02100"
+      ]
+    },
+    "尚义泽": {
+      "decision": "keep",
+      "reason": "本地联名署尙義澤，同篇亦有尚瑞泽。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F11120150-04300"
+      ]
+    },
+    "尚九铉": {
+      "decision": "keep",
+      "reason": "本地儒生联名完整书写尙九鉉。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-I14110080-01900"
+      ]
+    },
+    "尚云河": {
+      "decision": "keep",
+      "reason": "本地儒生联名完整书写尙雲河，紧接尚绚、尚缟。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D36050120-03100"
+      ]
+    },
+    "尚云浩": {
+      "decision": "keep",
+      "reason": "副司果尙澐上报改名雲浩获允，确有尚姓完整姓名及官府记载的原名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K19110100-02300",
+        "https://sjw.history.go.kr/id/SJW-K20040190-01900"
+      ]
+    },
+    "尚仁焕": {
+      "decision": "keep",
+      "reason": "本地儒生联名独立署尙仁煥，旁列尚元焕、尚理焕。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G10090210-01500"
+      ]
+    },
+    "尚仁瞻": {
+      "decision": "keep",
+      "reason": "尙仁瞻为同案尚仁詹的完整异写，原文两处写瞻附校注詹，另篇保留瞻字。同人完整异写并列记录。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D08040160-02700",
+        "https://sjw.history.go.kr/id/SJW-D08040220-00600",
+        "https://sjw.history.go.kr/id/SJW-D08040270-00900"
+      ]
+    },
+    "尚仁詹": {
+      "decision": "keep",
+      "reason": "朝鲜任命篇任尙仁詹为吕岛万户，同案原文尙仁瞻旁复载校写尙仁詹。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-B07120270-01300",
+        "https://sjw.history.go.kr/id/SJW-D08040160-02700"
+      ]
+    },
+    "尚仁道": {
+      "decision": "keep",
+      "reason": "朝鲜狱讼中与尹昌亨并列，姓名边界清楚。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D06100110-01800"
+      ]
+    },
+    "尚今": {
+      "decision": "hold",
+      "reason": "原索引有孝男之妻和弑夫案中的女犯用例，确在人称位置。现有记载未交代姓氏，也有普通语词尚今切入索引。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-B02020110-00900",
+        "https://sjw.history.go.kr/id/SJW-F31050060-02500"
+      ]
+    },
+    "尚休泽": {
+      "decision": "keep",
+      "reason": "科举条尙東圭父休澤，父子同姓关系提供完整姓名证据。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G19090010-03000"
+      ]
+    },
+    "尚伟周": {
+      "decision": "keep",
+      "reason": "本国官员任命尙偉周为副司勇。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D05120260-01400"
+      ]
+    },
+    "尚保": {
+      "decision": "hold",
+      "reason": "狱案疏中尙喆、尙保并称，同段反复省姓称一復、一宇等；尚保确指人，但尚保的全名与姓氏未获确认。其他近邻是仍保等词或带姓的姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G11070110-01800"
+      ]
+    },
+    "尚健容": {
+      "decision": "keep",
+      "reason": "原文以幼學尙健容独立记名，触犯夜禁。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H17040090-02200"
+      ]
+    },
+    "尚傅": {
+      "decision": "remove",
+      "reason": "内侍府职衔，原文有尙傅辛錫祚、尙傅崔震泰、尙傅尹起莘、尙傅安倬榮。典礼加资唯一独立蓝标篇把该职衔与差备人员切开，无独立韩国姓名正证。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F02110010-01200",
+        "https://sjw.history.go.kr/id/SJW-F02110010-01300",
+        "https://sjw.history.go.kr/id/SJW-F02110010-03100",
+        "https://sjw.history.go.kr/id/SJW-J13010100-02500",
+        "https://sjw.history.go.kr/id/SJW-K29070250-02600",
+        "https://dh.aks.ac.kr/hanyang/wiki/index.php/편찬항목:임선빈",
+        "https://kyudb.snu.ac.kr/book/text.do?book_cd=GK12271_00&item_cd=EJR&mid=&vol_no="
+      ]
+    },
+    "尚允植": {
+      "decision": "keep",
+      "reason": "原文尙允植任侍从院左侍御，为本地完整人名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K39080180-00700"
+      ]
+    },
+    "尚元容": {
+      "decision": "keep",
+      "reason": "本地儒生联名的完整姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H23070250-02700"
+      ]
+    },
+    "尚元昌": {
+      "decision": "keep",
+      "reason": "兵曹加资条列为本国闲良，全文独立写出尙元昌。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F11040160-01700"
+      ]
+    },
+    "尚元焕": {
+      "decision": "keep",
+      "reason": "本地儒生联名尙元煥，旁列尚仁焕、尚理焕。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G10090210-01500"
+      ]
+    },
+    "尚光泽": {
+      "decision": "keep",
+      "reason": "本国黄海道案件中有冠姓尙光澤的完整姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G02110120-01900"
+      ]
+    },
+    "尚克容": {
+      "decision": "keep",
+      "reason": "本地儒生联名尙克容，旁列尚元容。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H23070250-02700"
+      ]
+    },
+    "尚兑铉": {
+      "decision": "keep",
+      "reason": "本地儒生联名中的完整姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-I14110080-01900"
+      ]
+    },
+    "尚军": {
+      "decision": "hold",
+      "reason": "晋州案件被捕者与思弘、司空连并列，另一个原文是诉讼证人。资料能确认这几处指人，未确认姓氏而无法按尚姓全名收录。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F11120290-03100",
+        "https://sjw.history.go.kr/id/SJW-G05010220-02500"
+      ]
+    },
+    "尚南容": {
+      "decision": "keep",
+      "reason": "本地儒生联名尙南容，旁列尚穆容。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H23070250-02700"
+      ]
+    },
+    "尚发": {
+      "decision": "hold",
+      "reason": "未决标记见崔国亮家奴尙發等，另篇记军士尙發。能确认各处为人物，未见完整姓氏，带他姓的同形省名也不构成独立尚姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D37070210-01800",
+        "https://sjw.history.go.kr/id/SJW-D37090260-00600",
+        "https://sjw.history.go.kr/id/SJW-G05080020-02300"
+      ]
+    },
+    "尚可喜": {
+      "decision": "remove",
+      "reason": "明军千总、后为清平南王。承政院明载为率军的唐千总，另一条可喜、嘉喜校勘仍同人，查无独立韩国同名证据。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A09080030-00300",
+        "https://sjw.history.go.kr/id/SJW-A12020060-00900"
+      ]
+    },
+    "尚叶": {
+      "decision": "hold",
+      "reason": "一处为潭阳尹尚叶的后两字；另一处是槐山僧尙葉，与僧法有等并列，能证明法名，未得俗姓全名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F09090010-00200",
+        "https://sjw.history.go.kr/id/SJW-K31060280-01900"
+      ]
+    },
+    "尚启泽": {
+      "decision": "keep",
+      "reason": "孝烈上言明载尙載東的父亲啓澤，母亲尹氏，父子关系补足姓氏。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G08080200-02400"
+      ]
+    },
+    "尚周铉": {
+      "decision": "keep",
+      "reason": "本国部将任命原文尙周鉉。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K16070230-01800"
+      ]
+    },
+    "尚命": {
+      "decision": "hold",
+      "reason": "实名命中主体为趙尙命、其省称，外交文明确记为清国外大臣。另有一条未决是新及第金舜民的次知尙命，未获该人姓氏正证，不足以保留为尚姓全名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F03120260-03200",
+        "https://sjw.history.go.kr/id/SJW-F11020290-02900",
+        "https://sjw.history.go.kr/id/SJW-F28100020-02100"
+      ]
+    },
+    "尚喆": {
+      "decision": "hold",
+      "reason": "原文可查沈尚喆、金尚喆及异写金商喆；独立标签所连的逆喆等同属该案省姓。未决数处为沈尚吉案缘坐弟，另有不明单名，未发现独立尚姓正证。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F03100210-01900",
+        "https://sjw.history.go.kr/id/SJW-F17100070-01600",
+        "https://sjw.history.go.kr/id/SJW-F01040080-02300"
+      ]
+    },
+    "尚喜仁": {
+      "decision": "keep",
+      "reason": "承政院西北武士尙喜仁；同篇另一处写尙喜人而附校为尙喜仁。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F04050280-03300"
+      ]
+    },
+    "尚在": {
+      "decision": "hold",
+      "reason": "未决的尙在明确是家婢的名，未能确认姓氏。海量同形是仍在的词语，不能当人名证据。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F15110260-02600"
+      ]
+    },
+    "尚复容": {
+      "decision": "keep",
+      "reason": "朝鲜官员任命条以尙復容为训练主簿。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H06120200-01700"
+      ]
+    },
+    "尚夔铉": {
+      "decision": "keep",
+      "reason": "本国文科给分录明载幼学尙夔鉉。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K25050120-02000"
+      ]
+    },
+    "尚大容": {
+      "decision": "keep",
+      "reason": "守门将任命处列完整尙大容。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H02010100-01200"
+      ]
+    },
+    "尚大昌": {
+      "decision": "keep",
+      "reason": "本地教练官尙大昌。另篇把官称尚万户对应其人，反证其姓。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F11080110-02300",
+        "https://sjw.history.go.kr/id/SJW-F17020150-01500"
+      ]
+    },
+    "尚太": {
+      "decision": "hold",
+      "reason": "原索引未决出现在乐安奴尙太名位，未见其姓；其余正文有金、姜、孔、崔、李等带姓姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H07040040-02600"
+      ]
+    },
+    "尚孙": {
+      "decision": "hold",
+      "reason": "黄海道徒年名单和晋州奴婢案确以尙孫称人，但未载姓。另案金昌得的父亲尙孫属金姓，不能用来给尚孙补证。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D05070130-02400",
+        "https://sjw.history.go.kr/id/SJW-H12100090-03200",
+        "https://sjw.history.go.kr/id/SJW-H17030090-01800"
+      ]
+    },
+    "尚宅河": {
+      "decision": "keep",
+      "reason": "本地儒生联名独立署尙宅河。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H23070250-02700"
+      ]
+    },
+    "尚宇汉": {
+      "decision": "keep",
+      "reason": "禁卫营入直哨官尙宇漢，有姓名和职位双重证据。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-E04010040-00600"
+      ]
+    },
+    "尚安容": {
+      "decision": "keep",
+      "reason": "本地儒生联名完整写尙安容。另一出处的尙安容苟焉哉是语词拼接，独立联名正证足以保留。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H23070250-02700",
+        "https://sjw.history.go.kr/id/SJW-F03100270-02800"
+      ]
+    },
+    "尚寅泽": {
+      "decision": "keep",
+      "reason": "朝鲜疏名以「幼學尙寅澤」列名，同列生員尙履澤是另一人。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F22031090-01400"
+      ]
+    },
+    "尚寿昌": {
+      "decision": "keep",
+      "reason": "兵批「以尙壽昌爲會寧浦萬戶」。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D44081210-01700",
+        "https://sjw.history.go.kr/id/SJW-D41020180-02100"
+      ]
+    },
+    "尚履昌": {
+      "decision": "keep",
+      "reason": "朝鲜哨官尙履昌，后有康翎縣監任命，可确认履昌省姓用例的全名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F08060090-03100",
+        "https://sjw.history.go.kr/id/SJW-F14070030-00900"
+      ]
+    },
+    "尚履泽": {
+      "decision": "keep",
+      "reason": "江原道疏名中的「生員尙履澤」，另见同尙寅澤联名的朝鲜儒生名单。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F02030120-02700",
+        "https://sjw.history.go.kr/id/SJW-F22031090-01400"
+      ]
+    },
+    "尚已": {
+      "decision": "remove",
+      "reason": "案牍「見醉之永化，尙已原情，使酒之春卜，豈可斷法」的尙已修饰原情。前文分别具名金永化和朴春卜。复核其余全文命中与其他来源，未见尚姓整名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G08050290-05300"
+      ]
+    },
+    "尚师泽": {
+      "decision": "keep",
+      "reason": "朝鲜儒疏署名尙師澤，与文漢光、柳命華、兪漢謙等联名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F11120150-04300"
+      ]
+    },
+    "尚应昌": {
+      "decision": "keep",
+      "reason": "兵批录前司果尙應昌，与鄭伏龍、金尙炫、安處仁分别列名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D44080240-02400"
+      ]
+    },
+    "尚式": {
+      "decision": "hold",
+      "reason": "果川杀人案的尙式指涉一名参与者，同案人有金金男（省称金男）、大雲、必貞。档案只记此二字，索引未决，尚姓完整写法无从证实。其他确切用例为金尙式整名或词语，不能挪作同一人。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F17060240-03100",
+        "https://sjw.history.go.kr/id/SJW-D15070180-02000",
+        "https://sjw.history.go.kr/id/SJW-A15090130-00600"
+      ]
+    },
+    "尚强周": {
+      "decision": "keep",
+      "reason": "兵批「以尙强周爲宣沙浦僉使」。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D18070110-00200"
+      ]
+    },
+    "尚弼周": {
+      "decision": "keep",
+      "reason": "吏批任繕工假監役，后任繕工監役，均具名尙弼周。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D15010170-01100",
+        "https://sjw.history.go.kr/id/SJW-D15050110-01200"
+      ]
+    },
+    "尚弼国": {
+      "decision": "keep",
+      "reason": "修繕獻陵任繕工監役尙弼國。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D16030120-00500"
+      ]
+    },
+    "尚归周": {
+      "decision": "keep",
+      "reason": "朝鲜官员任命记尙歸周，先后任僉知、副護軍。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D02090230-00300",
+        "https://sjw.history.go.kr/id/SJW-D03010060-01200"
+      ]
+    },
+    "尚彦宅": {
+      "decision": "keep",
+      "reason": "军门武经考讲名单列尙彦宅，与禹正夏、黃檄、具致勳等分别计名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F37020221-00800"
+      ]
+    },
+    "尚彦泽": {
+      "decision": "keep",
+      "reason": "兵批任訓鍊主簿尙彦澤，后续职务用例亦具名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F43120200-00800",
+        "https://sjw.history.go.kr/id/SJW-F44060170-02500"
+      ]
+    },
+    "尚彦铎": {
+      "decision": "keep",
+      "reason": "兵批任車嶺僉使尙彦鐸。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F51040160-01000"
+      ]
+    },
+    "尚得": {
+      "decision": "hold",
+      "reason": "同段能实证韓尙得、金尙得后文省姓。另有私奴、文書直或流配人员记作尙得，但未查到这些用例有尚姓全名。溫陽越獄案两次明记私奴尙得；韩国学中央研究院藏契约另有仅记单名的奴尙得。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G06100160-04200",
+        "https://sjw.history.go.kr/id/SJW-G08090150-03300",
+        "https://sjw.history.go.kr/id/SJW-F06050270-01900",
+        "https://sjw.history.go.kr/id/SJW-G19060160-03500",
+        "https://sjw.history.go.kr/id/SJW-G19060180-02300",
+        "https://sjw.history.go.kr/id/SJW-H11110020-02100",
+        "https://sjw.history.go.kr/id/SJW-H11110030-02100",
+        "https://jsg.aks.ac.kr/dir/view?dataId=ANC_G002%2BAKS%2BKSM-XE.0000.0000-20101008.B003a_003_00376_XXX"
+      ]
+    },
+    "尚得容": {
+      "decision": "keep",
+      "reason": "朝鲜兵批先后任部將、守門將，具名尙得容。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G17060240-03400",
+        "https://sjw.history.go.kr/id/SJW-G18010050-01700"
+      ]
+    },
+    "尚得越": {
+      "decision": "remove",
+      "reason": "官报「殺獄罪人尙得越獄逃躱事」，越属连续动词「越獄」，捕逃追报断为「私奴尙得……越獄逃躱」，三字系姓名片段黏连动词。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H11060050-02600",
+        "https://sjw.history.go.kr/id/SJW-H11110030-02100"
+      ]
+    },
+    "尚得龙": {
+      "decision": "keep",
+      "reason": "朝鲜任訓鍊判官尙得龍。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H13070280-01600"
+      ]
+    },
+    "尚快贤": {
+      "decision": "keep",
+      "reason": "正文「豐德居尙快賢擊錚」，本案案卷完整记父「尙光澤」，又称子「快賢」，证实尙快賢整个姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G06030020-01800"
+      ]
+    },
+    "尚愉容": {
+      "decision": "keep",
+      "reason": "朝鲜联名名录列「尙東九·尙東旭·尙愉容·尙元容·尙克容·許淳」。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H23070250-02700"
+      ]
+    },
+    "尚愚先": {
+      "decision": "remove",
+      "reason": "同段先有「右承旨鄭尙愚進伏」，后「命守令先退，又命尙愚先退」。先属「先退」；另一段亦有「仍命尙愚先退，尙愚退出」。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G23120160-02800",
+        "https://sjw.history.go.kr/id/SJW-G20090080-01600"
+      ]
+    },
+    "尚戌": {
+      "decision": "keep",
+      "reason": "朝鲜司饔院当事人名单并列「葦魚所進上陪持人朴守萬·尙戌等」。该本国职务及具名记录独立于实录内援引的春秋宋国同名人。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F05050050-00900",
+        "https://sillok.history.go.kr/id/kva_10511002_003"
+      ]
+    },
+    "尚持敬": {
+      "decision": "keep",
+      "reason": "朝鲜案卷区分豐德幼學尙持敬与被代试者張鉉揆，明确前者整名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H03021030-02400"
+      ]
+    },
+    "尚文焕": {
+      "decision": "keep",
+      "reason": "朝鲜儒疏连署名单列尙文煥，另列尙能煥。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G10090210-01500"
+      ]
+    },
+    "尚斗植": {
+      "decision": "keep",
+      "reason": "章陵參奉尙斗植任命和免任均有正式记录。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K37050120-00200",
+        "https://sjw.history.go.kr/id/SJW-K37050130-00300"
+      ]
+    },
+    "尚旭铉": {
+      "decision": "keep",
+      "reason": "同日朝鲜官报任免五衛將两条都具名尙旭鉉。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K08070010-04330",
+        "https://sjw.history.go.kr/id/SJW-K08070010-03100"
+      ]
+    },
+    "尚时昌": {
+      "decision": "keep",
+      "reason": "朝鲜任東部主簿及軍器主簿尙時昌。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F03100180-01500",
+        "https://sjw.history.go.kr/id/SJW-F04030230-01100"
+      ]
+    },
+    "尚旺": {
+      "decision": "remove",
+      "reason": "君上评论尹蓍東上疏涉及的老人「其老人之雖老尙旺」，旺是形容老人身体仍好，尙为副词。全文其他命中未支持尚姓整名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G14070230-01400"
+      ]
+    },
+    "尚明焕": {
+      "decision": "keep",
+      "reason": "朝鲜联署「金時明·尙明煥·申光億」单独列名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H13100110-02300"
+      ]
+    },
+    "尚月": {
+      "decision": "hold",
+      "reason": "义禁府报告「緣坐罪人咸陽府尙月等」指涉人，书中仅存这两字。另有1870年画僧题名尙月，与致罪记录时代不同，文化遗产释文无俗姓或对应全名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G06010250-03400",
+        "https://archive.chungbuk.re.kr/prog/assetsDetail/0208/AS000000008359Ks4lJ0/view.do?mno=0208_0_7950"
+      ]
+    },
+    "尚有喆": {
+      "decision": "keep",
+      "reason": "朝鲜联署名单分别录「尹弼履·尙有喆·趙彬」。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H08110300-02400"
+      ]
+    },
+    "尚有泽": {
+      "decision": "keep",
+      "reason": "朝鲜户籍讨论明确记「西部桃知洞居幼學尙有澤，戶籍有率」。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F33060110-01900"
+      ]
+    },
+    "尚期周": {
+      "decision": "keep",
+      "reason": "朝鲜兵批玉江萬戶尙期周，有续任名册。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D22030180-00300",
+        "https://sjw.history.go.kr/id/SJW-D23090210-00500"
+      ]
+    },
+    "尚未": {
+      "decision": "remove",
+      "reason": "原文写「罪人尙未承款」「已受七次之刑，而尙未就服」，同段分别具名尹憘、成虎彬。尙未修饰承款和就服。另查全文命中及其他来源，未证同形完整姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D20040260-02100"
+      ]
+    },
+    "尚梅": {
+      "decision": "hold",
+      "reason": "赦放长名单的「尙梅」指涉人，但名单同时混录占同、龜才、㗡先等只记单名或省称者。日记全文仅见这一条，尚姓与完整性无法核实。独立纪念馆档案也记过不同年代的同形给名，但出于金姓家庭子女名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F11020020-03800",
+        "https://search.i815.or.kr/contents/mijooAcademy/mijooAcademyList.do?pageIndex=135"
+      ]
+    },
+    "尚楚": {
+      "decision": "hold",
+      "reason": "三覆议案「其被打，不若尙楚」仅一处用未决二字作比较，未见全名。另有明确的朴尙楚、林尙楚，时代和事件不同，无法给此处补姓。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F16110270-00300",
+        "https://sjw.history.go.kr/id/SJW-G13040020-03100",
+        "https://sjw.history.go.kr/id/SJW-L03020210-00200"
+      ]
+    },
+    "尚殷昌": {
+      "decision": "keep",
+      "reason": "朝鲜兵批軍器判官尙殷昌。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F17020040-00800"
+      ]
+    },
+    "尚每": {
+      "decision": "hold",
+      "reason": "龍洞宮处分案的内人只记尙每，整名与姓氏未核实。泰仁军人金尙每、古契所见仅记给名的婢尙每年代或身份不同，不能用来还原内人整名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H15010260-02100",
+        "https://sjw.history.go.kr/id/SJW-F20120260-01700",
+        "https://jsg.aks.ac.kr/dir/view?dataId=ANC_G002%2BAKS%2BKSM-XE.1627.0000-20101008.B001a_001_00306_XXX"
+      ]
+    },
+    "尚毕得": {
+      "decision": "keep",
+      "reason": "朝鲜人员名单在「安就·尙畢得·南泰績」等完整名单中单列其名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G01050110-03300"
+      ]
+    },
+    "尚永焕": {
+      "decision": "keep",
+      "reason": "朝鲜任咸鏡北道觀察府主事以及免官都具名尙永煥。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K38070230-00800",
+        "https://sjw.history.go.kr/id/SJW-K38070250-01200"
+      ]
+    },
+    "尚沄": {
+      "decision": "keep",
+      "reason": "「出身尙澐」为守門將候选，另有任职、改名「雲浩」的官报，旧名属可信有据的完整写法。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K18040130-01200",
+        "https://sjw.history.go.kr/id/SJW-K19110100-02300"
+      ]
+    },
+    "尚沄成": {
+      "decision": "keep",
+      "reason": "「以尙澐成·申岐朝·李承東·盧儀壽，爲五衛將」。现有官报证据在完整姓名位，无法据另一处尙澐无「成」而删此有据写法。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K19010020-00700"
+      ]
+    },
+    "尚泰詹": {
+      "decision": "keep",
+      "reason": "朝鲜任寧陵參奉尙泰詹。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-C10030030-01400"
+      ]
+    },
+    "尚浣": {
+      "decision": "keep",
+      "reason": "朝鲜官报录軍部技手、軍器廠技手尙浣。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K40100270-00200",
+        "https://sjw.history.go.kr/id/SJW-K41050290-00400"
+      ]
+    },
+    "尚润昌": {
+      "decision": "keep",
+      "reason": "朝鲜任鹿島萬戶、馬島萬戶尙潤昌。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F05080150-00900",
+        "https://sjw.history.go.kr/id/SJW-F05090060-00200"
+      ]
+    },
+    "尚湙": {
+      "decision": "keep",
+      "reason": "朝鲜官报先任電報總局委員，后任恩津電報司長，均具名尙湙。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K24030220-01000",
+        "https://sjw.history.go.kr/id/SJW-K24060240-00400",
+        "https://sjw.history.go.kr/id/SJW-K40010250-00300"
+      ]
+    },
+    "尚溶": {
+      "decision": "keep",
+      "reason": "官报独立具名任价川郡守尙溶。尙濬另有其他官报整名，两种有据姓名均保留。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K33030010-00600"
+      ]
+    },
+    "尚潠": {
+      "decision": "keep",
+      "reason": "官报列電報總局委員尙潠派公州，其他官报同类任命见尙湙。任所相同提示可能异写，原文均作整名，无法判唯一写法，保留两形。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K24060010-00900",
+        "https://sjw.history.go.kr/id/SJW-K24060240-00400"
+      ]
+    },
+    "尚濬": {
+      "decision": "keep",
+      "reason": "单独任职名为尙濬，另明确有改名睿浩的官报，保留原字濬。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K20040190-01900",
+        "https://sjw.history.go.kr/id/SJW-K23100070-03700"
+      ]
+    },
+    "尚灏": {
+      "decision": "keep",
+      "reason": "朝鲜官报「尙灝任農商工部參書官」，后任文官銓考所委員、工務局長。另见琉球王尙灝，同名有独立的韩国任职用例。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K43100040-00200",
+        "https://sjw.history.go.kr/id/SJW-L01070300-00900",
+        "https://sjw.history.go.kr/id/SJW-L01080100-00700",
+        "https://waks.aks.ac.kr/rsh/dir/rview.aspx?dataID=AKS-2013-CKD-1240001_DIC%4000014891&rshID=AKS-2013-CKD-1240001"
+      ]
+    },
+    "尚熊": {
+      "decision": "keep",
+      "reason": "朝鲜官员「守門將郭碩立·尙熊」分别列名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-A18100130-00700"
+      ]
+    },
+    "尚熙泽": {
+      "decision": "keep",
+      "reason": "朝鲜联名名单连续两处作尙熙澤，例如「郭林喆·尙熙澤·高鎭翼」。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G00070040-02400",
+        "https://sjw.history.go.kr/id/SJW-G06070110-01600"
+      ]
+    },
+    "尚父子": {
+      "decision": "remove",
+      "reason": "三国蜀汉的评论「於臣則有瞻·尙父子」指諸葛瞻、諸葛尙二人，父子是关系词。语境还以北地王劉諶为例。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K14040170-01700"
+      ]
+    },
+    "尚特": {
+      "decision": "remove",
+      "reason": "义禁府抄录逆囚載翰的缘坐亲属，尙特在五名「姪」中。实录明记该案主犯趙載翰，故此处是赵家侄辈名的省姓。暂无全写赵尚特的独立见证。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G00040050-01200",
+        "https://sillok.history.go.kr/id/wva_10004001_005"
+      ]
+    },
+    "尚珏": {
+      "decision": "remove",
+      "reason": "英祖三十年同一洪梓按决、致祭孝烈妇及一次杖毙案。派遣原文点名金相珏，并预说「相珏雖終於一次」；御史复奏也称金相珏。孤见「尙珏一次徑斃」兼省姓与相、尙异字，不能作为尚姓完整姓名。白尙珏、李尙珏、金尙珏的其他完整用例均不改变这条判断。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F30041230-01400",
+        "https://sjw.history.go.kr/id/SJW-F30040140-02000",
+        "https://sjw.history.go.kr/id/SJW-F30070230-02600",
+        "https://sjw.history.go.kr/id/SJW-G08020060-01600",
+        "https://sjw.history.go.kr/id/SJW-G16041270-02000",
+        "https://sjw.history.go.kr/id/SJW-K37040010-00300"
+      ]
+    },
+    "尚理焕": {
+      "decision": "keep",
+      "reason": "朝鲜上疏名单在尙元煥之后明确单列尙理煥，同篇另有尙能煥。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G10090210-01500"
+      ]
+    },
+    "尚瑞泽": {
+      "decision": "keep",
+      "reason": "两篇朝鲜联署独立具名尙瑞澤，同篇尙義澤另列。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F11120150-04300",
+        "https://sjw.history.go.kr/id/SJW-F15030110-03000"
+      ]
+    },
+    "尚男": {
+      "decision": "hold",
+      "reason": "本国记录中的私奴、房直和囚犯确实被称为尙男，但身份及称名记录未证这些人以尚为姓。其中另有完整自报车尙男及车尙男父仁聖的记录，未证与其他年份的尙男属于同人。《送尹内禁时不忘记》另列一位男奴尚男，名册仍未交代此人的姓氏。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D15060130-00200",
+        "https://sjw.history.go.kr/id/SJW-F34110270-00700",
+        "https://sjw.history.go.kr/id/SJW-F51010130-01400",
+        "https://sjw.history.go.kr/id/SJW-G11070080-03700",
+        "https://sjw.history.go.kr/id/SJW-G12090090-08000",
+        "https://sjw.history.go.kr/id/SJW-G14100060-01400",
+        "https://www.hiks.or.kr/attach/periodical/pdf/3.pdf#page=292"
+      ]
+    },
+    "尚番": {
+      "decision": "hold",
+      "reason": "宗亲府税谷案确有首奴尙番，索引未决，原文未交代其姓。朴尙番罪案及朱尙番房屋受损记录年代不同，无法拿来补此首奴的姓氏。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F10060250-02000",
+        "https://sjw.history.go.kr/id/SJW-D23040220-02300",
+        "https://sjw.history.go.kr/id/SJW-J01060210-02000"
+      ]
+    },
+    "尚百铉": {
+      "decision": "keep",
+      "reason": "高宗朝任命条具名尙百鉉任懿寧園守奉官。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K27010270-04900"
+      ]
+    },
+    "尚益昌": {
+      "decision": "keep",
+      "reason": "兵批具名「前司果尙益昌」，后为古今島僉使，早期还有联署。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F06050170-01200",
+        "https://sjw.history.go.kr/id/SJW-F08051170-01500",
+        "https://sjw.history.go.kr/id/SJW-F04100150-01700"
+      ]
+    },
+    "尚睿浩": {
+      "decision": "keep",
+      "reason": "「出身尙濬名字，改以睿浩」，同一条官文明确旧全名和新本人名，后续有尙睿浩的实际完整任职用例。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K20040190-01900"
+      ]
+    },
+    "尚禝铉": {
+      "decision": "keep",
+      "reason": "免任原文明确作「慈城郡守尙禝鉉」，此前同职任命为尙稷鉉。疑同人异写，三字在原文均为完整人名，按已有规则与尚稷铉并列。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K32100140-00200",
+        "https://sjw.history.go.kr/id/SJW-K31070020-00400",
+        "https://sjw.history.go.kr/id/SJW-K31070020-00600"
+      ]
+    },
+    "尚禹泽": {
+      "decision": "keep",
+      "reason": "朝鲜按府县列名，長湍府项完整列作尙禹澤。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F39090200-00800"
+      ]
+    },
+    "尚禹铉": {
+      "decision": "keep",
+      "reason": "朝鲜五衛將任命原文完整列尙禹鉉，与韩友善、李义益并列。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-J08050060-01900"
+      ]
+    },
+    "尚秀民": {
+      "decision": "keep",
+      "reason": "朝鲜夜禁案具名「幼學金履權·尙秀民」，各自姓名边界明确。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G02110250-01200"
+      ]
+    },
+    "尚稷铉": {
+      "decision": "keep",
+      "reason": "部將任命及積城縣監、慈城郡守任命均具名尙稷鉉。積城加阶时见尙穆鉉，慈城免任时见尙禝鉉。完整写法分别有原文依据。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K17120290-09400",
+        "https://sjw.history.go.kr/id/SJW-K20010290-02500",
+        "https://sjw.history.go.kr/id/SJW-K31070020-00600",
+        "https://sjw.history.go.kr/id/SJW-K20060040-02700",
+        "https://sjw.history.go.kr/id/SJW-K32100140-00200"
+      ]
+    },
+    "尚穆容": {
+      "decision": "keep",
+      "reason": "朝鲜联署「尙南容·尙穆容·兪宅柱」中独立列名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H23070250-02700"
+      ]
+    },
+    "尚穆铉": {
+      "decision": "keep",
+      "reason": "積城縣監的高宗二十年任、升、转任连续记录为「尙稷鉉」「尙穆鉉」「尙稷鉉」。加阶记录明确完整三字为穆；疑同人异写并留。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K20060040-02700",
+        "https://sjw.history.go.kr/id/SJW-K20010290-02500",
+        "https://sjw.history.go.kr/id/SJW-K20080010-04400",
+        "https://sjw.history.go.kr/id/SJW-K20120140-01200"
+      ]
+    },
+    "尚立": {
+      "decision": "hold",
+      "reason": "惠山僉使条先称李尙立、后称尙立，結契案索引也明属李尙立。另一案索引明确属金尙立。杂石买卖案两次记录私奴尙立，只能证为当事人的称名，未证是完整尚姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D03010260-02100",
+        "https://sjw.history.go.kr/id/SJW-F04050190-00500",
+        "https://sjw.history.go.kr/id/SJW-D19090240-01100",
+        "https://sjw.history.go.kr/id/SJW-C00120250-02100"
+      ]
+    },
+    "尚纬周": {
+      "decision": "keep",
+      "reason": "「前吏文學官尙緯周稱名人」直接具名，另一条家属记其为尙仁詹之子。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D08100050-00500",
+        "https://sjw.history.go.kr/id/SJW-D08120020-01600"
+      ]
+    },
+    "尚经周": {
+      "decision": "keep",
+      "reason": "兵曹具名为「出身尙經周」，同姓亲缘记录作「尙仁詹子經周」。与另文独立具名尙緯周都留。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D06070160-00600",
+        "https://sjw.history.go.kr/id/SJW-D08040020-01000",
+        "https://sjw.history.go.kr/id/SJW-D08040030-01700"
+      ]
+    },
+    "尚维周": {
+      "decision": "keep",
+      "reason": "朝鲜原文直接具名「峙寨僉使尙維周」，另为捕捉兵营军官，多篇反复具名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D34010250-00300",
+        "https://sjw.history.go.kr/id/SJW-D37050200-01200",
+        "https://sjw.history.go.kr/id/SJW-D37050220-01000"
+      ]
+    },
+    "尚能": {
+      "decision": "remove",
+      "reason": "承政院误标正文「漢文·唐宗，尙能割恩而斷義」，是「尚且能」。另见朝鲜僧渾虛的法名「尙能」，该条标识的是法名，未发现同形的完整尚姓姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G03070220-02400",
+        "https://encykorea.aks.ac.kr/Article/E0027033"
+      ]
+    },
+    "尚能焕": {
+      "decision": "keep",
+      "reason": "联署在金得鍊和金宗鍊之间单列尙能煥，同文也独立列尙理煥。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G10090210-01500"
+      ]
+    },
+    "尚致丰": {
+      "decision": "keep",
+      "reason": "承文院先以幼學尙致豐差补吏文學官，后具名记其去职。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K05120100-01100",
+        "https://sjw.history.go.kr/id/SJW-K05120120-01600"
+      ]
+    },
+    "尚致元": {
+      "decision": "keep",
+      "reason": "朝鲜兵批与李根導、李祖榮等分别具名任五衛將。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K16120230-02110"
+      ]
+    },
+    "尚致宪": {
+      "decision": "keep",
+      "reason": "朝鲜多人联署在李昌煥和金濟宅之间单列尙致憲。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-H23070250-02700"
+      ]
+    },
+    "尚致范": {
+      "decision": "keep",
+      "reason": "朝鲜上疏在尙元容、尙貞鉉间独立列尙致範。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-I14110080-01900"
+      ]
+    },
+    "尚范植": {
+      "decision": "keep",
+      "reason": "「前別選軍官尙範植，贈兵議」直接具名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K20060080-01200"
+      ]
+    },
+    "尚虑": {
+      "decision": "remove",
+      "reason": "「而尙慮凶計之不得終售」中的尙为副词、慮支配后文宾语，是尚且担心之意。两字因错误姓名标记被纳入。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G05040280-01300"
+      ]
+    },
+    "尚要": {
+      "decision": "hold",
+      "reason": "「尙要之始掩終告」「尙要納賂掩慝」指沔川李或辰案的同一证人或案内知情者，案卷未明姓。《审理录》报道同案也未提供其全名。另见「師尙／要害處」与「尙要譽」等文字命中，并非姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G07060050-03400",
+        "https://sjw.history.go.kr/id/SJW-D36060040-01000",
+        "https://sjw.history.go.kr/id/SJW-F11110300-02600",
+        "https://www.moleg.go.kr/mpbleg/mpblegInfo.mo?mid=a10402020000&mpb_leg_pst_seq=125206"
+      ]
+    },
+    "尚贞铉": {
+      "decision": "keep",
+      "reason": "朝鲜联署原文在尙致範和徐柱珏之间单列尙貞鉉。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-I14110080-01900"
+      ]
+    },
+    "尚载东": {
+      "decision": "keep",
+      "reason": "两篇均具名「豐德幼學尙載東」，并记父啓澤、母尹氏。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G08080200-02400",
+        "https://sjw.history.go.kr/id/SJW-G08100100-02600"
+      ]
+    },
+    "尚载养": {
+      "decision": "keep",
+      "reason": "联名原文「李惟乘·尙載養·李圾」据名录边界可独立识别。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-G01080210-06600"
+      ]
+    },
+    "尚辉周": {
+      "decision": "keep",
+      "reason": "朝鲜「尙輝周爲瓦署別提」为完整任命用例。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D30080070-01700"
+      ]
+    },
+    "尚述": {
+      "decision": "hold",
+      "reason": "孝宗十年处绞案反复记录尙述，确指案内人物，但各篇只存称名，无籍贯、亲属或他源全名来证明尙是姓。不能从三十四次沿用同一写法推断完整姓名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-B10020040-01200",
+        "https://sjw.history.go.kr/id/SJW-B10020080-01900",
+        "https://sjw.history.go.kr/id/SJW-B10020190-01100"
+      ]
+    },
+    "尚适": {
+      "decision": "keep",
+      "reason": "兵批列「朴煥·尙適爲部將」，紧接翌月「新除授部將尙適」和后续前部将个人上疏，明确朝鲜官员。姓名索引未决也有多篇独立用例。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F02120290-00600",
+        "https://sjw.history.go.kr/id/SJW-F03010300-03000",
+        "https://sjw.history.go.kr/id/SJW-F04070060-04500"
+      ]
+    },
+    "尚选": {
+      "decision": "keep",
+      "reason": "肅宗朝兵批任訓鍊判官、都摠都事及郭山郡守，任内卒，均写尙選。与英祖、正祖朝后来书写的尹尙選、金尙選不是同一人。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D26030060-01400",
+        "https://sjw.history.go.kr/id/SJW-D26070120-02000",
+        "https://sjw.history.go.kr/id/SJW-D27090240-00200",
+        "https://sjw.history.go.kr/id/SJW-D28020270-01600",
+        "https://sjw.history.go.kr/id/SJW-F20080190-03000",
+        "https://sjw.history.go.kr/id/SJW-G05020110-03000"
+      ]
+    },
+    "尚逊": {
+      "decision": "keep",
+      "reason": "兵批任「尙遜爲呂島萬戶」，入侍奏职姓名和武科经历时也作尙遜。与旁支尹家出继诸条的尹尙遜及朝鲜通礼院趙尙遜分别核对。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F01070280-02300",
+        "https://sjw.history.go.kr/id/SJW-F01080190-03000",
+        "https://sjw.history.go.kr/id/SJW-E00120260-02000",
+        "https://sjw.history.go.kr/id/SJW-F11090250-01700"
+      ]
+    },
+    "尚逷": {
+      "decision": "keep",
+      "reason": "朝鲜兵批先后任忠壯衛將、兔城僉使，三篇具名尙逷。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F06030250-01400",
+        "https://sjw.history.go.kr/id/SJW-F11030250-02400",
+        "https://sjw.history.go.kr/id/SJW-F11040220-00300"
+      ]
+    },
+    "尚逿": {
+      "decision": "keep",
+      "reason": "肅宗朝原文在「幼學柳載華·尙逿·咸一海」中独立列名，另一条该幼學个人发言也作尙逿；与英祖朝任军职尙逷均有原文正证。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D44081100-02000",
+        "https://sjw.history.go.kr/id/SJW-D44081130-01800",
+        "https://sjw.history.go.kr/id/SJW-F11030250-02400"
+      ]
+    },
+    "尚郁": {
+      "decision": "remove",
+      "reason": "御器案将与有得同盗、熔铸、末后自首的银匠省称尙郁，次日记籍为鍾城府奴。后续请命明确写「金尙郁」，免一律，且其弟金啓郁同为御库故物打成者。案内另有中官朴尙郁，同篇同时列其全名与银匠的省称。五月公式化连启的单篇索引朴尙郁与隔日基本逐字相同的索引尙郁不同，正文属银匠案；另有楚山朴尙郁案独立。其余裸形标为宋、鄭等人的省姓，无独立尚姓完整证据。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F39010200-03200",
+        "https://sjw.history.go.kr/id/SJW-F39010210-01400",
+        "https://sjw.history.go.kr/id/SJW-F39010210-01700",
+        "https://sjw.history.go.kr/id/SJW-F39010240-01300",
+        "https://sjw.history.go.kr/id/SJW-F39050120-02400",
+        "https://sjw.history.go.kr/id/SJW-F39050130-01100",
+        "https://sjw.history.go.kr/id/SJW-F41080020-02100",
+        "https://sjw.history.go.kr/id/SJW-F41080040-00900",
+        "https://sjw.history.go.kr/id/SJW-F47070300-03500",
+        "https://sjw.history.go.kr/id/SJW-F00090300-02400",
+        "https://sjw.history.go.kr/id/SJW-G11040060-01800",
+        "https://sjw.history.go.kr/id/SJW-H31030200-02200",
+        "https://sillok.history.go.kr/id/kua_13901021_001"
+      ]
+    },
+    "尚阳周": {
+      "decision": "keep",
+      "reason": "朝鲜兵批任「尙陽周爲慶德宮假衛將」。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D12120210-01300"
+      ]
+    },
+    "尚雨泽": {
+      "decision": "keep",
+      "reason": "朝鲜兵批在皮弘淵、韓宗俊等各具名官员间列尙雨澤为守門將，有完整姓名边界。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F17020040-01300"
+      ]
+    },
+    "尚震": {
+      "decision": "keep",
+      "reason": "承政院明列嘉靖年间朝鲜大臣尙震；朝鲜文科姓名、尚姓和木川本贯字段相互印证。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-B01060080-01100",
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1519_002606",
+        "https://dh.aks.ac.kr/~sonamu5/sndm/1_raw_data/1_1-%EA%B3%BC%EA%B1%B0_%ED%95%A9%EA%B2%A9%EC%9E%90_%EB%8D%B0%EC%9D%B4%ED%84%B0%28%EB%AC%B8%EA%B3%BC%29.xlsx"
+      ]
+    },
+    "尚麟植": {
+      "decision": "keep",
+      "reason": "大韩帝国侍從院官员任免明记独立完整姓名尙麟植。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K41110260-01100"
+      ]
+    },
+    "尚鼎周": {
+      "decision": "keep",
+      "reason": "朝鲜兵批直接写「尙鼎周爲登山僉使」。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F02060240-02900"
+      ]
+    },
+    "尚齐根": {
+      "decision": "keep",
+      "reason": "朝鲜联署「嚴啓泰·尙齊根·柳景元」独立具名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F35090020-02800"
+      ]
+    },
+    "尚龙泽": {
+      "decision": "keep",
+      "reason": "朝鲜联署在尙謞、劉萬元之间单列尙龍澤。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D35090070-01600"
+      ]
+    },
+    "尚子贱": {
+      "decision": "keep",
+      "reason": "朝鲜文科亲属表记尙子賤，姓氏字段明列尙，为应试者的妻父。",
+      "sources": [
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1684_007097",
+        "https://dh.aks.ac.kr/~sonamu5/sndm/1_raw_data/2_1-%EC%B9%9C%EC%86%8D_%EB%8D%B0%EC%9D%B4%ED%84%B0%28%EB%AC%B8%EA%B3%BC%29.xlsx"
+      ]
+    },
+    "尚孝忠": {
+      "decision": "keep",
+      "reason": "朝鲜文科亲属表尙孝忠为尙震的父亲，姓氏尚，本贯木川。",
+      "sources": [
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1519_002606",
+        "https://dh.aks.ac.kr/~sonamu5/sndm/1_raw_data/2_1-%EC%B9%9C%EC%86%8D_%EB%8D%B0%EC%9D%B4%ED%84%B0%28%EB%AC%B8%EA%B3%BC%29.xlsx"
+      ]
+    },
+    "尚甫": {
+      "decision": "keep",
+      "reason": "朝鲜文科亲属表明列尙甫，姓氏尚，本贯木川，有独立榜目姓氏证据。",
+      "sources": [
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1519_002606",
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1498_002063",
+        "https://dh.aks.ac.kr/~sonamu5/sndm/1_raw_data/2_1-%EC%B9%9C%EC%86%8D_%EB%8D%B0%EC%9D%B4%ED%84%B0%28%EB%AC%B8%EA%B3%BC%29.xlsx"
+      ]
+    },
+    "尚耆孙": {
+      "decision": "keep",
+      "reason": "朝鲜文科亲属表姓名尙耆孫，姓氏字段为尚，与多条亲属档关联。",
+      "sources": [
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1634_005716",
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1590_004334",
+        "https://dh.aks.ac.kr/~sonamu5/sndm/1_raw_data/2_1-%EC%B9%9C%EC%86%8D_%EB%8D%B0%EC%9D%B4%ED%84%B0%28%EB%AC%B8%EA%B3%BC%29.xlsx"
+      ]
+    },
+    "尚英孚": {
+      "decision": "keep",
+      "reason": "朝鲜文科亲属表完整写尙英孚，姓氏尚，本贯木川。",
+      "sources": [
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1519_002606",
+        "https://dh.aks.ac.kr/~sonamu5/sndm/1_raw_data/2_1-%EC%B9%9C%EC%86%8D_%EB%8D%B0%EC%9D%B4%ED%84%B0%28%EB%AC%B8%EA%B3%BC%29.xlsx"
+      ]
+    },
+    "尚蓍孙": {
+      "decision": "keep",
+      "reason": "朝鲜文科亲属表全名尙蓍孫，姓氏字段为尙。另一部家谱有同写，载父尙朋南。",
+      "sources": [
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1651_006165",
+        "https://kostma.aks.ac.kr/FamilyTree/PersonList.aspx?bonkwan_no=&curPage=224&mode=2&pageSize=100",
+        "https://dh.aks.ac.kr/~sonamu5/sndm/1_raw_data/2_1-%EC%B9%9C%EC%86%8D_%EB%8D%B0%EC%9D%B4%ED%84%B0%28%EB%AC%B8%EA%B3%BC%29.xlsx"
+      ]
+    },
+    "尚鹏南": {
+      "decision": "keep",
+      "reason": "朝鲜多条文科亲属结构化记录作尙鵬南，姓尙、木川本贯。韩国学中央研究院家谱另有完整尙朋南写法，表述中记为尙蓍孫之父；当前名单的鵬写法有独立全名证据，不因同音朋改写。",
+      "sources": [
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1580_004039",
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1584_004157",
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1590_004345",
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1603_004629",
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1564_003598",
+        "https://kostma.aks.ac.kr/FamilyTree/PersonList.aspx?bonkwan_no=&curPage=224&mode=2&pageSize=100",
+        "https://dh.aks.ac.kr/~sonamu5/sndm/1_raw_data/2_1-%EC%B9%9C%EC%86%8D_%EB%8D%B0%EC%9D%B4%ED%84%B0%28%EB%AC%B8%EA%B3%BC%29.xlsx"
+      ]
+    }
+  }
+}
