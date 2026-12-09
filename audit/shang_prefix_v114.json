@@ -49,7 +49,21 @@
     "尚述",
     "尚郁"
   ],
-  "added": [],
+  "added": [
+    "尚朋南"
+  ],
+  "confirmed_additions": [
+    {
+      "name": "尚朋南",
+      "parallel_spelling": "尚鹏南",
+      "reason": "《万家谱》卷14第91面右侧同列写「子震」「子朋南」「子蓍孫」。谱系所载尚震之子、李济臣岳父，与朝鲜榜目记录的尙鵬南为同一人。原书影明确作朋，补录尚朋南，两种写法并列。",
+      "source_urls": [
+        "https://kostma.aks.ac.kr/imageViewer/ImageViewer.aspx?datauci=JOKBO_B001_014&imagetype=mangabo&defaultpage=91&viewmode=bookmode&Viewoption=inmul",
+        "https://kostma.aks.ac.kr/FamilyTree/PersonView.aspx?personid=pd088334",
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1580_004039"
+      ]
+    }
+  ],
   "outcomes": {
     "尚一": {
       "decision": "hold",
@@ -1331,8 +1345,10 @@
     },
     "尚鹏南": {
       "decision": "keep",
-      "reason": "朝鲜多条文科亲属结构化记录作尙鵬南，姓尙、木川本贯。韩国学中央研究院家谱另有完整尙朋南写法，表述中记为尙蓍孫之父；当前名单的鵬写法有独立全名证据，不因同音朋改写。",
+      "reason": "《万家谱》卷14第91面右侧同列写「子震」「子朋南」「子蓍孫」。谱系所载尚震之子、李济臣岳父，与朝鲜榜目记录的尙鵬南为同一人。原书影明确作朋，补录尚朋南，两种写法并列。",
       "sources": [
+        "https://kostma.aks.ac.kr/imageViewer/ImageViewer.aspx?datauci=JOKBO_B001_014&imagetype=mangabo&defaultpage=91&viewmode=bookmode&Viewoption=inmul",
+        "https://kostma.aks.ac.kr/FamilyTree/PersonView.aspx?personid=pd088334",
         "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1580_004039",
         "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1584_004157",
         "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.PMn_1590_004345",
