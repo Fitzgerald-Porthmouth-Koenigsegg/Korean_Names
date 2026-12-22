@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-23",
+  "version": "v115",
+  "QA_version": "v084",
+  "scope": 18,
+  "counts": {
+    "retained": 17,
+    "corrected_and_merged": 1
+  },
+  "original_XML_files": 297,
+  "original_XML_articles": 1896507,
+  "corrections": {
+    "田万敌": "田万积"
+  },
+  "outcomes": {
+    "俞敌万": {
+      "status": "留",
+      "original": "兪敵萬",
+      "reason": "任杨下万户，另有给送弓矢的独立记录，两篇完整具名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D23070260-00300",
+        "https://sjw.history.go.kr/id/SJW-D23070260-00600"
+      ]
+    },
+    "元万敌": {
+      "status": "留",
+      "original": "元萬敵",
+      "reason": "吏批任活人别提，承文院另有制述官元萬敵的调转记录。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D29070190-01200",
+        "https://sjw.history.go.kr/id/SJW-D29090290-02300"
+      ]
+    },
+    "刘万敌": {
+      "status": "留",
+      "original": "劉萬敵",
+      "reason": "颁赏名单具名副司勇劉萬敵。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D07080110-01100"
+      ]
+    },
+    "崔万敌": {
+      "status": "留",
+      "original": "崔萬敵",
+      "reason": "守仆崔萬敵与李时华并列。1690年医科榜目另有清州同名者，两处人士是否同人待证。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F02080260-01200",
+        "https://people.aks.ac.kr/front/tabCon/exm/exmView.aks?category=dirSer&exmId=EXM_Z2_6JOb_1690_003456&isEQ=true&kristalSearchArea=P"
+      ]
+    },
+    "张万敌": {
+      "status": "留",
+      "original": "張萬敵",
+      "reason": "谢恩、下直两篇均记为仁遮外万户張萬敵。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-C06100120-00200",
+        "https://sjw.history.go.kr/id/SJW-C06110130-00300"
+      ]
+    },
+    "方万敌": {
+      "status": "留",
+      "original": "方萬敵",
+      "reason": "兵曹书吏方萬敵与同僚崔尚崙、柳井亮并列。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-C08110180-01000"
+      ]
+    },
+    "曹无敌": {
+      "status": "留",
+      "original": "曺無敵",
+      "reason": "监查、洪清兵使虞候和朔州府使记录多次具名曺無敵。QA 依既有正形写曹。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-B02030152-03800",
+        "https://sjw.history.go.kr/id/SJW-B03100030-01300",
+        "https://sjw.history.go.kr/id/SJW-B06010090-00200"
+      ]
+    },
+    "朴万敌": {
+      "status": "留",
+      "original": "朴萬敵",
+      "reason": "两篇审理记录具名，其中一次与李震耉、尹夏济并列。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D06050050-00700",
+        "https://sjw.history.go.kr/id/SJW-D07040100-02000"
+      ]
+    },
+    "朴千敌": {
+      "status": "留",
+      "original": "朴千敵",
+      "reason": "兵批任忠壮将，后续病中辞职一条仍完整作朴千敵。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F33020090-00900",
+        "https://sjw.history.go.kr/id/SJW-F33070040-01600"
+      ]
+    },
+    "权万敌": {
+      "status": "留",
+      "original": "權萬敵",
+      "reason": "下直记录具名仁遮外万户權萬敵，另有同名加资记录。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D33050020-00300",
+        "https://sjw.history.go.kr/id/SJW-F12120280-01500"
+      ]
+    },
+    "李万敌": {
+      "status": "留",
+      "original": "李萬敵",
+      "reason": "吏批任南部主簿李萬敵，另有同名者见于狱案和街市纠纷记录。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D25060250-01100",
+        "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=SJW&book_cd=GK12788_00&vol_no=0385&page_no=080b",
+        "https://sjw.history.go.kr/id/SJW-C02040110-01800",
+        "https://sjw.history.go.kr/id/SJW-F00120290-01700"
+      ]
+    },
+    "李无敌": {
+      "status": "留",
+      "original": "李無敵",
+      "reason": "下直原文和承政院手稿156b均作安骨万户李無敵，三字连续具名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D25020210-01200",
+        "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=SJW&book_cd=GK12788_00&vol_no=0383&page_no=156b"
+      ]
+    },
+    "李泰敌": {
+      "status": "留",
+      "original": "李泰敵",
+      "reason": "任童蒙教官的承政院手稿069a写李泰敵，第三字的攴旁清楚。与相邻页郑泰铉的「泰」对读，第二字也可辨。另见李泰績于英祖朝狱案，年代和上下文均不同。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-K21020290-02000",
+        "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=SJW&book_cd=GK12788_00&vol_no=2920&page_no=069a",
+        "https://sjw.history.go.kr/id/SJW-F05040200-03600"
+      ]
+    },
+    "柳万敌": {
+      "status": "留",
+      "original": "柳萬敵",
+      "reason": "教练官名单列柳萬敵，后任弥助项佥使，任命及下直记录均完整具名。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-E04070170-02300",
+        "https://sjw.history.go.kr/id/SJW-F01070280-02300",
+        "https://sjw.history.go.kr/id/SJW-F01080160-00200"
+      ]
+    },
+    "田万敌": {
+      "status": "校正",
+      "original": "田萬敵〔校勘：田萬積〕",
+      "corrected": "田万积",
+      "reason": "田萬敵是承政院手稿同一次论功中的原写。同篇姓名校勘明确标为田萬積，肃宗朝武科榜目把江界武人具名田萬積，《英祖实录》同批军功别单亦写田萬積。据校勘、榜目和军功记录归并至已有的田万积，手稿底文收入审计。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-F04050260-04900",
+        "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=SJW&book_cd=GK12788_00&vol_no=0662&page_no=119a",
+        "https://sjw.history.go.kr/id/SJW-F02070050-02600",
+        "https://sillok.history.go.kr/id/kua_10504006_001",
+        "https://dh.aks.ac.kr/~sonamu5/wiki/index.php/SEDB%3A1710%EB%85%84%28%E8%82%85%E5%AE%97_36%29_%E5%BA%9A%E5%AF%85_%EC%A6%9D%EA%B4%91%EC%8B%9C%28%E5%A2%9E%E5%BB%A3%E8%A9%A6%29_%EB%AC%B4%EA%B3%BC%28%E6%AD%A6%E7%A7%91%29"
+      ]
+    },
+    "金万敌": {
+      "status": "留",
+      "original": "金萬敵",
+      "reason": "兵批任忠翊将、昌洲佥使，另见别军职金萬敵的加资记录。",
+      "sources": [
+        "https://sjw.history.go.kr/id/SJW-D20010030-01500",
+        "https://sjw.history.go.kr/id/SJW-D26020190-00700"
+      ]
+    },
+    "蔡无敌": {
+      "status": "留",
+      "original": "蔡無敵",
+      "reason": "《明宗实录》具名蔡無敵，韩国民族文化大百科记为朝鲜文臣，曾任茂朱县监。",
+      "sources": [
+        "https://sillok.history.go.kr/id/wma_11211006_001",
+        "https://encykorea.aks.ac.kr/Article/E0055591",
+        "https://www.nrich.go.kr/conservation/boardView.do?bbs_idx=41995&bbscd=33&boardTypeGubun=1&menuIdx=1506"
+      ]
+    },
+    "申敌万": {
+      "status": "留",
+      "original": "申敵萬",
+      "reason": "1652年壬辰增广司马榜目申當萬条的兄弟栏完整列出신적만（申敵萬）。",
+      "sources": [
+        "https://kdp.aks.ac.kr/inde/people?id=POKS.PEOPLE.exm_ppl.EXM_SA_6JOb_1652_012068"
+      ]
+    }
+  }
+}
