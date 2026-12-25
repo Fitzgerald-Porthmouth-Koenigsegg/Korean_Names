@@ -1,27 +1,28 @@
 {
-  "version": "v115",
-  "date": "2026-12-23",
-  "QA_version": "v084",
-  "name_count": 359991,
-  "sha256": "fd3eac37ebe37f2024a954a70327b25ce477f5d2e247b59109d68398f2b7db13",
+  "version": "v116",
+  "date": "2026-12-26",
+  "QA_version": "v085",
+  "name_count": 359989,
+  "sha256": "6b8ca35c042bb2c1f5dd37387674b5cee88368829929648345fb09f00872b5fe",
   "encoding": "UTF-8 without BOM",
   "newline": "CRLF",
-  "repository_base_commit": "7410c4795b7713b6525d45a117930f29d88e06b9",
-  "repository_base_blob": "c8098059fbb52cd5dae6c8b780f34d1ed006cc98",
+  "repository_base_commit": "deaa0d6b2884abdc849647f2f2b481b6329194bb",
+  "repository_base_blob": "25a60b2f03d8918032ff12f94ab48c4d6d7935be",
   "added_vs_repository": 0,
-  "removed_vs_repository": 1,
+  "removed_vs_repository": 2,
   "new_global_character_rules": {},
   "normalization_affected_names": 0,
-  "normalization_exact_merges": 1,
-  "semantic_removals": [],
-  "audit": "audit/di_names_v115.json",
+  "normalization_exact_merges": 0,
+  "semantic_removals": [
+    "刘牢",
+    "刘牢之"
+  ],
+  "audit": "audit/liu_lao_li_lao_v116.json",
   "unanswered_user_forms": 0,
   "active_semantic_holds": 0,
   "whole_project_all_possible_names_complete": false,
   "all_entries_individually_human_identity_verified": false,
   "complete_tentative_user_readings_retained_with_private_provenance": true,
   "public_payload_contains_local_paths_user_feedback_or_book_scans": false,
-  "exact_name_corrections": {
-    "田万敌": "田万积"
-  }
+  "exact_name_corrections": {}
 }

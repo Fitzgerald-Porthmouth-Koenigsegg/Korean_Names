@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-26",
+  "version": "v116",
+  "QA_version": "v085",
+  "scope": 3,
+  "original_XML_files": 297,
+  "original_XML_articles": 1896507,
+  "removed": [
+    "刘牢",
+    "刘牢之"
+  ],
+  "retained": [
+    "李老"
+  ],
+  "outcomes": {
+    "刘牢": {
+      "action": "remove",
+      "category": "原索引误切完整姓名",
+      "reason": "唯一的两字姓名索引截出「劉牢」，正文紧接「之之徒」。按讲史上下文应读作「劉牢之／之徒」，前一个「之」属于姓名。全部4处「劉牢」正文命中均连写「劉牢之」。",
+      "sources": [
+        {
+          "title": "谢安举荐谢玄、刘牢之的讲史原文",
+          "url": "https://sjw.history.go.kr/id/SJW-H06050020-05100"
+        }
+      ]
+    },
+    "刘牢之": {
+      "action": "remove",
+      "category": "讲史引及域外人物",
+      "reason": "《晋书》本传明确记为东晋彭城人，字道坚。承政院五处相关人名索引集中于两篇讲史，一篇说谢玄用他为先锋，另一篇说他在晋末先后背叛王恭、司马元显和桓玄。此次在原始承政院 XML 和其他史料中均未找到独立的韩国同名用例。",
+      "sources": [
+        {
+          "title": "《晋书》卷八十四刘牢之传",
+          "url": "https://zh.wikisource.org/wiki/晉書/卷084#劉牢之"
+        },
+        {
+          "title": "谢玄任先锋的原文",
+          "url": "https://sjw.history.go.kr/id/SJW-A14070180-02200"
+        },
+        {
+          "title": "晋末旧事的原文",
+          "url": "https://sjw.history.go.kr/id/SJW-H04120100-02500"
+        }
+      ]
+    },
+    "李老": {
+      "action": "keep",
+      "category": "独立可证的朝鲜完整姓名",
+      "reason": "朝鲜文科亲属原表第16906和29904行均列完整姓名「李老」、姓「李」、本贯「丹陽」，归同一人物编号。韩国学中央研究院《李谦》条记李老为李谦的曾祖父。承政院三处同形索引另有解释。「李老於地部」据《仁祖实录》平行文字指在户曹久任的李溟。「李老去周」用老子典故。「獻納李老」据同一个安塾补外案为李东老脱一「東」字。",
+      "sources": [
+        {
+          "title": "韩国学中央研究院《李谦》条",
+          "url": "https://encykorea.aks.ac.kr/Article/E0043531#s2"
+        },
+        {
+          "title": "朝鲜文科亲属原表",
+          "url": "https://dh.aks.ac.kr/~sonamu5/sndm/1_raw_data/2_1-%EC%B9%9C%EC%86%8D_%EB%8D%B0%EC%9D%B4%ED%84%B0%28%EB%AC%B8%EA%B3%BC%29.xlsx"
+        },
+        {
+          "title": "承政院李老於地部",
+          "url": "https://sjw.history.go.kr/id/SJW-A22090200-00600"
+        },
+        {
+          "title": "《仁祖实录》李溟平行记载",
+          "url": "https://zh.wikisource.org/wiki/朝鮮王朝實錄/仁祖實錄/二十二年#9月19日"
+        },
+        {
+          "title": "李老去周典故",
+          "url": "https://sjw.history.go.kr/id/SJW-C00120180-01400"
+        },
+        {
+          "title": "承政院献纳条",
+          "url": "https://sjw.history.go.kr/id/SJW-C08040030-01400"
+        },
+        {
+          "title": "同案具名李东老",
+          "url": "https://sjw.history.go.kr/id/SJW-C08041140-01400"
+        }
+      ]
+    }
+  }
+}
