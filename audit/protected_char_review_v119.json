@@ -1,0 +1,497 @@
+[
+  {
+    "character": "㝡",
+    "name_occurrences": 200,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": null,
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "乾",
+    "name_occurrences": 110,
+    "archive_targets": [
+      "干"
+    ],
+    "kSimplifiedVariant": "U+4E7E U+5E72",
+    "kTraditionalVariant": "U+4E7E",
+    "target_reverse_fields": {
+      "干": {
+        "kSimplifiedVariant": "U+5E72",
+        "kTraditionalVariant": "U+4E7E U+5E72 U+5E79"
+      }
+    },
+    "semantic_variant": "U+4E79<kMorohashi:T U+4E81<kMorohashi:T",
+    "specialized_semantic_variant": "U+4E81<kFenn",
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "俱",
+    "name_occurrences": 11,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": null,
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "倣",
+    "name_occurrences": 2,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": "U+4EFF<kMatthews",
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "姪",
+    "name_occurrences": 1,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": null,
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "崙",
+    "name_occurrences": 287,
+    "archive_targets": [
+      "𪨧"
+    ],
+    "kSimplifiedVariant": "U+2AA27",
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {
+      "𪨧": {
+        "kTraditionalVariant": "U+5D19"
+      }
+    },
+    "semantic_variant": "U+4F96<kFenn U+5D18<kMeyerWempe",
+    "specialized_semantic_variant": null,
+    "decision": "convert_to_extended",
+    "selected_target": "𪨧"
+  },
+  {
+    "character": "巖",
+    "name_occurrences": 156,
+    "archive_targets": [
+      "𰎠"
+    ],
+    "kSimplifiedVariant": "U+303A0",
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {
+      "𰎠": {
+        "kTraditionalVariant": "U+5DD6"
+      }
+    },
+    "semantic_variant": "U+5CA9<kLau,kMatthews,kMeyerWempe",
+    "specialized_semantic_variant": null,
+    "decision": "convert_to_extended",
+    "selected_target": "𰎠"
+  },
+  {
+    "character": "廸",
+    "name_occurrences": 63,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": "U+8FEA<kMatthews",
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "廻",
+    "name_occurrences": 6,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": "U+56DE<kMeyerWempe U+8FF4<kLau,kMatthews",
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "慇",
+    "name_occurrences": 5,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": null,
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "懃",
+    "name_occurrences": 7,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": null,
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "搥",
+    "name_occurrences": 2,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": null,
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "撚",
+    "name_occurrences": 1,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": null,
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "撢",
+    "name_occurrences": 3,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": null,
+    "specialized_semantic_variant": "U+64A3",
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "昇",
+    "name_occurrences": 903,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": null,
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "昪",
+    "name_occurrences": 9,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": "U+5FED<kMatthews,kMeyerWempe",
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "榦",
+    "name_occurrences": 171,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": null,
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "樑",
+    "name_occurrences": 146,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": "U+6881<kMatthews,kMeyerWempe",
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "濬",
+    "name_occurrences": 513,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": "U+6D5A<kMatthews,kMeyerWempe",
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "灠",
+    "name_occurrences": 5,
+    "archive_targets": [
+      "𰜐"
+    ],
+    "kSimplifiedVariant": "U+30710",
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {
+      "𰜐": {
+        "kTraditionalVariant": "U+7060"
+      }
+    },
+    "semantic_variant": null,
+    "specialized_semantic_variant": null,
+    "decision": "convert_to_extended",
+    "selected_target": "𰜐"
+  },
+  {
+    "character": "燐",
+    "name_occurrences": 5,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": "U+3DE0<kMatthews U+7CA6<kMatthews,kMeyerWempe",
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "燿",
+    "name_occurrences": 2,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": "U+66DC<kCowles U+8000<kCowles,kFenn",
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "瞭",
+    "name_occurrences": 1,
+    "archive_targets": [
+      "了"
+    ],
+    "kSimplifiedVariant": "U+4E86 U+77AD",
+    "kTraditionalVariant": "U+77AD",
+    "target_reverse_fields": {
+      "了": {
+        "kSimplifiedVariant": "U+4E86",
+        "kTraditionalVariant": "U+4E86 U+77AD"
+      }
+    },
+    "semantic_variant": null,
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "穞",
+    "name_occurrences": 4,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": null,
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "箎",
+    "name_occurrences": 12,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": "U+7BEA<kMatthews",
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "篪",
+    "name_occurrences": 3,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": "U+7B8E<kMatthews",
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "簷",
+    "name_occurrences": 1,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": "U+6A90<kMatthews,kMeyerWempe",
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "粧",
+    "name_occurrences": 1,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": "U+599D<kLau,kMatthews,kMeyerWempe",
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "翺",
+    "name_occurrences": 5,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": "U+7FF1<kHKGlyph",
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "著",
+    "name_occurrences": 190,
+    "archive_targets": [
+      "着"
+    ],
+    "kSimplifiedVariant": "U+7740 U+8457",
+    "kTraditionalVariant": "U+8457",
+    "target_reverse_fields": {
+      "着": {
+        "kSimplifiedVariant": "U+7740",
+        "kTraditionalVariant": "U+7740 U+8457"
+      }
+    },
+    "semantic_variant": "U+7740",
+    "specialized_semantic_variant": "U+7740<kFenn U+87AB<kFenn",
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "譟",
+    "name_occurrences": 1,
+    "archive_targets": [
+      "𬤨"
+    ],
+    "kSimplifiedVariant": "U+2C928",
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {
+      "𬤨": {
+        "kTraditionalVariant": "U+8B5F"
+      }
+    },
+    "semantic_variant": "U+566A<kLau",
+    "specialized_semantic_variant": null,
+    "decision": "convert_to_extended",
+    "selected_target": "𬤨"
+  },
+  {
+    "character": "轝",
+    "name_occurrences": 1,
+    "archive_targets": [
+      "𬛼"
+    ],
+    "kSimplifiedVariant": "U+2C6FC",
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {
+      "𬛼": {
+        "kTraditionalVariant": "U+8F5D"
+      }
+    },
+    "semantic_variant": "U+8F3F<kMatthews",
+    "specialized_semantic_variant": null,
+    "decision": "convert_to_extended",
+    "selected_target": "𬛼"
+  },
+  {
+    "character": "遯",
+    "name_occurrences": 2,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": "U+9041<kSMSZD2003Index:TZ",
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "鍊",
+    "name_occurrences": 361,
+    "archive_targets": [
+      "𫔀"
+    ],
+    "kSimplifiedVariant": "U+2B500",
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {
+      "𫔀": {
+        "kTraditionalVariant": "U+934A"
+      }
+    },
+    "semantic_variant": "U+2EE00",
+    "specialized_semantic_variant": null,
+    "decision": "convert_to_extended",
+    "selected_target": "𫔀"
+  },
+  {
+    "character": "鼇",
+    "name_occurrences": 2,
+    "archive_targets": [],
+    "kSimplifiedVariant": null,
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {},
+    "semantic_variant": "U+9C32<kMatthews",
+    "specialized_semantic_variant": null,
+    "decision": "retain_protection",
+    "selected_target": null
+  },
+  {
+    "character": "鼈",
+    "name_occurrences": 2,
+    "archive_targets": [
+      "𱌇"
+    ],
+    "kSimplifiedVariant": "U+31307",
+    "kTraditionalVariant": null,
+    "target_reverse_fields": {
+      "𱌇": {
+        "kTraditionalVariant": "U+9F08"
+      }
+    },
+    "semantic_variant": "U+9C49<kMatthews",
+    "specialized_semantic_variant": null,
+    "decision": "convert_to_extended",
+    "selected_target": "𱌇"
+  }
+]
