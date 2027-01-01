@@ -1,0 +1,19 @@
+{
+  "南天": {
+    "decision": "remove_exact_truncation",
+    "retained": "南天祥",
+    "evidence": [
+      "承政院日记 XML 2nd_C14.sjw.y.xml，SJW-C14120200-00800，显宗14年12月20日，索引为南天，殿讲居首进士，给二分。",
+      "显宗实录14年12月19日殿讲居首条记南天祥，给二分。两书记日相差一天。"
+    ],
+    "links": [
+      "https://sjw.history.go.kr/id/SJW-C14120200-00800",
+      "https://sillok.history.go.kr/search/inspectionDayList.do?id=kra_114120",
+      "https://zh.wikisource.org/zh-hant/朝鮮王朝實錄/顯宗實錄/十四年"
+    ]
+  },
+  "郑伯榘": {
+    "decision": "retain_original_unconfirmed",
+    "reason": "未找到足以认定为中国人物或确认韩国身份的史料；不自动改为郑伯矩。"
+  }
+}
