@@ -1,5 +1,9 @@
 # 更新记录
 
+## v120
+
+新增全局正形塡→填，双名单及游戏文件同步核对。
+
 ## v119
 
 复核保护项，转写版放行七组扩展区字形，修订 v118 的 813 个姓名转写。原版名单保持不变。逐字及逐名记录见 `audit/protected_char_review_v119.json` 和 `audit/variant_transcription_v119.json`。

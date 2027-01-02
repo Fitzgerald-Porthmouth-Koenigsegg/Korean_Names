@@ -1,17 +1,15 @@
 {
-  "version": "v119",
+  "version": "v120",
   "name_count": 359988,
   "legacy_name_count": 359988,
-  "extended_names": 6270,
-  "extended_B_plus_names": 3946,
-  "changed_names": 3984,
-  "revised_v118_count": 813,
-  "sha256": "bbaaf7f92400c48f9c0d6d2aa32cdf6e8648f7691c01acefadea3581b58efefd",
-  "legacy_sha256": "079fdf6e55c5c180d9d26a6e6c866aec6c039625f02c17b5a1117c9efef66e4c",
-  "reference": "扩展字繁转简解析.zip",
-  "audit": "audit/variant_transcription_v119.json",
-  "protected_review": "audit/protected_char_review_v119.json",
+  "sha256": "0e3aff6209b512d3993180a7121ca944d061a2dd359cb098186f5a07d1c32337",
+  "legacy_sha256": "21d3e4faeeb278537d826f84b219b2743ba4291c60f04bf2a42aa73cb6a8efde",
+  "reference": "用户指定 塡→填",
+  "audit": "audit/tian_normalization_v120.json",
   "encoding": "UTF-8 without BOM",
   "newline": "CRLF",
-  "previous_commit": "0a80e14d02f73d092e9e7255cf7bb35af9a8af57"
+  "previous_commit": "a3ce24aa4317cfd02f380571132b8121c1de8d81",
+  "extended_names": 6270,
+  "extended_B_plus_names": 3946,
+  "changed_names": 3984
 }

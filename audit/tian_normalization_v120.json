@@ -1,0 +1,94 @@
+{
+  "version": "v120",
+  "rule": {
+    "塡": "填"
+  },
+  "scope": [
+    "konames.txt",
+    "konames_legacy.txt",
+    "customnames.json",
+    "both BotProfile.db"
+  ],
+  "legacy": {
+    "before_sha256": "079fdf6e55c5c180d9d26a6e6c866aec6c039625f02c17b5a1117c9efef66e4c",
+    "after_sha256": "21d3e4faeeb278537d826f84b219b2743ba4291c60f04bf2a42aa73cb6a8efde",
+    "count": 359988,
+    "changed_names": 23,
+    "mapping": {
+      "丁履塡": "丁履填",
+      "南书塡": "南书填",
+      "姜奎塡": "姜奎填",
+      "尹塡": "尹填",
+      "崔塡": "崔填",
+      "徐塡": "徐填",
+      "朴塡衡": "朴填衡",
+      "权常塡": "权常填",
+      "李东塡": "李东填",
+      "李塡": "李填",
+      "李天塡": "李天填",
+      "李彦塡": "李彦填",
+      "李炳塡": "李炳填",
+      "李邦塡": "李邦填",
+      "柳塡": "柳填",
+      "沈塡": "沈填",
+      "许塡": "许填",
+      "郑塡": "郑填",
+      "金塡": "金填",
+      "黄塡": "黄填",
+      "权塡": "权填",
+      "王塡": "王填",
+      "禹塡": "禹填"
+    }
+  },
+  "expanded": {
+    "before_sha256": "bbaaf7f92400c48f9c0d6d2aa32cdf6e8648f7691c01acefadea3581b58efefd",
+    "after_sha256": "0e3aff6209b512d3993180a7121ca944d061a2dd359cb098186f5a07d1c32337",
+    "count": 359988,
+    "changed_names": 23,
+    "mapping": {
+      "丁履塡": "丁履填",
+      "南书塡": "南书填",
+      "姜奎塡": "姜奎填",
+      "尹塡": "尹填",
+      "崔塡": "崔填",
+      "徐塡": "徐填",
+      "朴塡衡": "朴填衡",
+      "权常塡": "权常填",
+      "李东塡": "李东填",
+      "李塡": "李填",
+      "李天塡": "李天填",
+      "李彦塡": "李彦填",
+      "李炳塡": "李炳填",
+      "李邦塡": "李邦填",
+      "柳塡": "柳填",
+      "沈塡": "沈填",
+      "许塡": "许填",
+      "郑塡": "郑填",
+      "金塡": "金填",
+      "黄塡": "黄填",
+      "权塡": "权填",
+      "王塡": "王填",
+      "禹塡": "禹填"
+    }
+  },
+  "game_summary": {
+    "JSON": {
+      "count": 360395,
+      "changed_names": 23,
+      "before_sha256": "a81578af709a7babbd6dde647c3d77098464bb84f1822625c50291431961baeb",
+      "after_sha256": "d1ba5d7fc7a7f2bfdc27f1e817de90d6d601971dc9bb947704914bfd1dbaa583"
+    },
+    "original_DB": {
+      "count": 2274,
+      "changed_names": 0,
+      "before_sha256": "764a0666b7306a964985051335b9833b70d66161ba8510be1eb0300fd8af26ab",
+      "after_sha256": "764a0666b7306a964985051335b9833b70d66161ba8510be1eb0300fd8af26ab"
+    },
+    "HalfLife_DB": {
+      "count": 2274,
+      "changed_names": 0,
+      "before_sha256": "b26112bdf455b675cc7ea75592f17a1a386ad0e3c5286fb4a15e6d11c9ac07ca",
+      "after_sha256": "b26112bdf455b675cc7ea75592f17a1a386ad0e3c5286fb4a15e6d11c9ac07ca"
+    }
+  }
+}
