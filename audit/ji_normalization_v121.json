@@ -1,0 +1,58 @@
+{
+  "version": "v121",
+  "rule": {
+    "曁": "暨"
+  },
+  "scope": [
+    "konames.txt",
+    "konames_legacy.txt",
+    "customnames.json",
+    "both BotProfile.db"
+  ],
+  "legacy": {
+    "before_sha256": "21d3e4faeeb278537d826f84b219b2743ba4291c60f04bf2a42aa73cb6a8efde",
+    "after_sha256": "e02097cab54719c4b221c84089e07984d0c44bbc549033944db14c0a2b13ff0c",
+    "count": 359988,
+    "changed_names": 5,
+    "mapping": {
+      "具仁曁": "具仁暨",
+      "李曁": "李暨",
+      "王曁说": "王暨说",
+      "禹声曁": "禹声暨",
+      "韩曁": "韩暨"
+    }
+  },
+  "expanded": {
+    "before_sha256": "0e3aff6209b512d3993180a7121ca944d061a2dd359cb098186f5a07d1c32337",
+    "after_sha256": "14bc12a72e773cc4dd1ed2d525100e23060271b3cf9f9175d3278e4c36b63920",
+    "count": 359988,
+    "changed_names": 5,
+    "mapping": {
+      "具仁曁": "具仁暨",
+      "李曁": "李暨",
+      "王曁说": "王暨说",
+      "禹声曁": "禹声暨",
+      "韩曁": "韩暨"
+    }
+  },
+  "game_summary": {
+    "JSON": {
+      "count": 360395,
+      "changed_names": 5,
+      "before_sha256": "d1ba5d7fc7a7f2bfdc27f1e817de90d6d601971dc9bb947704914bfd1dbaa583",
+      "after_sha256": "4ab053528e4057cd632b543d73485e5b04bb437b61b53af2d7b4d504ec7d341c"
+    },
+    "original_DB": {
+      "count": 2274,
+      "changed_names": 0,
+      "before_sha256": "764a0666b7306a964985051335b9833b70d66161ba8510be1eb0300fd8af26ab",
+      "after_sha256": "764a0666b7306a964985051335b9833b70d66161ba8510be1eb0300fd8af26ab"
+    },
+    "HalfLife_DB": {
+      "count": 2274,
+      "changed_names": 0,
+      "before_sha256": "b26112bdf455b675cc7ea75592f17a1a386ad0e3c5286fb4a15e6d11c9ac07ca",
+      "after_sha256": "b26112bdf455b675cc7ea75592f17a1a386ad0e3c5286fb4a15e6d11c9ac07ca"
+    }
+  }
+}
